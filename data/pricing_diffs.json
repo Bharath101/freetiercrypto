@@ -1,91 +1,122 @@
 {
- "checked_at": "2026-11-29T10:45:45Z",
+ "checked_at": "2026-11-30T11:59:09Z",
  "checked": 67,
- "unchanged": 48,
+ "unchanged": 45,
  "baselined": [],
  "changed": [
   {
    "id": "trendspider",
    "name": "TrendSpider",
    "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-11-28T10:41:40Z",
-   "fetched_at": "2026-11-29T10:45:45Z",
+   "previous_fetch": "2026-11-29T10:45:45Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
    "added": [
-    "FREE",
+    ", a $938 value."
+   ],
+   "removed": [
     ", a $1,407 value.",
     "Solid alert system on @TrendSpider Software easy to get to know quickly. Hat tip to the product.",
     "Also, these alerts played out well (Using +3% sell, -2% stop)"
-   ],
-   "removed": [
-    "65% off your plan",
-    "$1,407 in free upgrades"
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-11-28T10:41:40Z",
-   "fetched_at": "2026-11-29T10:45:45Z",
+   "previous_fetch": "2026-11-29T10:45:45Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
    "added": [
-    "$2.076T",
-    "$36.514B"
+    "$2.094T",
+    "$59.033B"
    ],
    "removed": [
-    "$2.132T",
-    "$66.449B"
+    "$2.076T",
+    "$36.514B"
+   ]
+  },
+  {
+   "id": "cryptohopper",
+   "name": "Cryptohopper",
+   "url": "https://www.cryptohopper.com/pricing",
+   "previous_fetch": "2026-11-10T10:10:42Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
+   "added": [],
+   "removed": []
+  },
+  {
+   "id": "ledger",
+   "name": "Ledger",
+   "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
+   "previous_fetch": "2026-11-27T11:07:27Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
+   "added": [
+    "Get up to $80 in BTC and save big this Black Friday."
+   ],
+   "removed": [
+    "Last 3 days: Get up to $80 in BTC and save big."
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-11-28T10:41:40Z",
-   "fetched_at": "2026-11-29T10:45:45Z",
+   "previous_fetch": "2026-11-29T10:45:45Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
    "added": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ],
-   "removed": [
     "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
     "Get Free Demo"
+   ],
+   "removed": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ]
+  },
+  {
+   "id": "whalealert",
+   "name": "Whale Alert",
+   "url": "https://whale-alert.io/pricing",
+   "previous_fetch": "2026-11-27T11:07:27Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
+   "added": [
+    "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
+   ],
+   "removed": []
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-11-28T10:41:40Z",
-   "fetched_at": "2026-11-29T10:45:45Z",
+   "previous_fetch": "2026-11-29T10:45:45Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
    "added": [
+    "$17.86M",
+    "$0.0178",
+    "$4.13M",
+    "$1.44M",
+    "$0.0014",
+    "$1.26M"
+   ],
+   "removed": [
     "$287.40K",
     "$0.0011",
     "$1.88M",
     "$53.16M",
     "$1.0011",
     "$48.87M"
-   ],
-   "removed": [
-    "$7.97M",
-    "$0.0079",
-    "$527.66K",
-    "$53.11M",
-    "$1.0002",
-    "$96.71M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-11-28T10:41:40Z",
-   "fetched_at": "2026-11-29T10:45:45Z",
+   "previous_fetch": "2026-11-29T10:45:45Z",
+   "fetched_at": "2026-11-30T11:59:09Z",
    "added": [
-    "$2.076T",
-    "$36.514B"
+    "$2.094T",
+    "$59.033B"
    ],
    "removed": [
-    "$2.132T",
-    "$66.449B"
+    "$2.076T",
+    "$36.514B"
    ]
   }
  ],
@@ -118,7 +149,12 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpsknfnk8m', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpp8h3akc7', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "arkham",
@@ -129,11 +165,6 @@
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
-  },
-  {
-   "id": "oneinch",
-   "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpjisx7bqf', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
