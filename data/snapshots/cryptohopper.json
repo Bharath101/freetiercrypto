@@ -1,12 +1,11 @@
 {
  "id": "cryptohopper",
  "url": "https://www.cryptohopper.com/pricing",
- "fetched_at": "2026-11-30T11:59:09Z",
- "sha256": "812c7c721cfe29fc01f63f9d7375c278e60a439797182569f303137807c97b19",
+ "fetched_at": "2026-12-01T19:40:32Z",
+ "sha256": "d932cefc9c2f49972de5ac144408a4c1c4c08c7c75da6be5c13b0ec034db71da",
  "lines": [
   "Black Friday: a full year of Hero for $903 with code BF30. That is $645 less than paying monthly. Ends December 1.",
   "See yearly plans",
-  "$9.99 to $99.99/month",
   "30% off your first payment on every plan",
   "A full year of Hero for $903 with code BF30. That is $645 less than paying monthly. Ends December 1.",
   "Monthly",
@@ -14,6 +13,7 @@
   "billed annually",
   "Save $58 compared to monthly",
   "Save $138 compared to monthly",
-  "Save $258 compared to monthly"
+  "Save $258 compared to monthly",
+  "$9.99 to $99.99/month"
  ]
 }

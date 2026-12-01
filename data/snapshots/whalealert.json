@@ -1,8 +1,8 @@
 {
  "id": "whalealert",
  "url": "https://whale-alert.io/pricing",
- "fetched_at": "2026-11-30T11:59:09Z",
- "sha256": "ed954197569cc8a3bfdb17c4dadeef8e9c0961731235203cfa6e60efdcbdd996",
+ "fetched_at": "2026-12-01T19:40:32Z",
+ "sha256": "920ead769f05bf59d4c5ff3677b482b0171d9542eda504597abe4bf59ee62f0c",
  "lines": [
   "Home | Whale Alert",
   "Alerts",
@@ -14,7 +14,6 @@
   "Create your own custom alerts -",
   "Free Trial",
   "Explore More Alerts",
-  "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
   "The Whale Alert dashboard is the only tool you need to stay up to date",
   "with important crypto transactions, live analytics and breaking news.",
   "Transactions",

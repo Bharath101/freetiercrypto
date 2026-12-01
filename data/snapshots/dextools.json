@@ -1,14 +1,14 @@
 {
  "id": "dextools",
  "url": "https://www.dextools.io/app/en/pricing",
- "fetched_at": "2026-11-30T11:59:09Z",
- "sha256": "ac207ac018b2f7e844aae9672a69b1147be820456651dedd123df0c0be8876b7",
+ "fetched_at": "2026-12-01T19:40:32Z",
+ "sha256": "d5d31295e602983beb6ca4a412a733d1a382ba7d7be6cf15c6ffffa38e791279",
  "lines": [
-  "$17.86M",
-  "$0.0178",
-  "$4.13M",
-  "$1.44M",
-  "$0.0014",
-  "$1.26M"
+  "$2.91M",
+  "$0.0029",
+  "$1.53M",
+  "$6.65M",
+  "$0.0066",
+  "$1.37M"
  ]
 }

@@ -1,17 +1,13 @@
 {
  "id": "kubera",
  "url": "https://www.kubera.com/",
- "fetched_at": "2026-11-28T10:41:40Z",
- "sha256": "9b404fc113ad3c77cd5613819ab8216fbbff7eff9c4b0830e6a03db383a1695b",
+ "fetched_at": "2026-12-01T19:40:32Z",
+ "sha256": "14fb5f076b2025a037d779334be880f648fb67c1e1a692a9463f38332270affa",
  "lines": [
   "$2500/year.",
-  "$250",
-  "Unlimited portfolios",
-  "Unlimited users",
-  "Unlimited documents",
-  "Unlimited AI agent operations",
   "1:1 Zoom calls with your dedicated expert",
   "$2500",
+  "$250",
   "Try all the features during your trial.",
   "Choose your subscription plan when the trial ends."
  ]

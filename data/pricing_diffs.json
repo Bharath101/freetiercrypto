@@ -1,122 +1,193 @@
 {
- "checked_at": "2026-11-30T11:59:09Z",
+ "checked_at": "2026-12-01T19:40:32Z",
  "checked": 67,
- "unchanged": 45,
+ "unchanged": 41,
  "baselined": [],
  "changed": [
-  {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-11-29T10:45:45Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
-   "added": [
-    ", a $938 value."
-   ],
-   "removed": [
-    ", a $1,407 value.",
-    "Solid alert system on @TrendSpider Software easy to get to know quickly. Hat tip to the product.",
-    "Also, these alerts played out well (Using +3% sell, -2% stop)"
-   ]
-  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-11-29T10:45:45Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
    "added": [
-    "$2.094T",
-    "$59.033B"
+    "$2.162T",
+    "$80.776B"
    ],
    "removed": [
-    "$2.076T",
-    "$36.514B"
+    "$2.094T",
+    "$59.033B"
    ]
+  },
+  {
+   "id": "coinmarketcap",
+   "name": "CoinMarketCap (API)",
+   "url": "https://coinmarketcap.com/api/pricing/",
+   "previous_fetch": "2026-11-23T10:58:39Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [
+    "🎉 10% off all yearly plans with code at checkout"
+   ],
+   "removed": []
   },
   {
    "id": "cryptohopper",
    "name": "Cryptohopper",
    "url": "https://www.cryptohopper.com/pricing",
-   "previous_fetch": "2026-11-10T10:10:42Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
    "added": [],
    "removed": []
+  },
+  {
+   "id": "bitsgap",
+   "name": "Bitsgap",
+   "url": "https://bitsgap.com/pricing",
+   "previous_fetch": "2026-11-20T10:15:30Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [
+    "$55",
+    "You save $168 a year",
+    "$119",
+    "You save $360 a year"
+   ],
+   "removed": [
+    "$35",
+    "You save $414 a year",
+    "$75",
+    "You save $894 a year"
+   ]
+  },
+  {
+   "id": "cointracking",
+   "name": "CoinTracking",
+   "url": "https://cointracking.info/pricing/",
+   "previous_fetch": "2026-11-23T10:58:39Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [],
+   "removed": [
+    "$41.99/year",
+    "â¬32.99/year",
+    "$124.99/year",
+    "â¬94.99/year",
+    "from $179.99/year",
+    "from â¬149.99/year",
+    "$1,439.20"
+   ]
   },
   {
    "id": "ledger",
    "name": "Ledger",
    "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
-   "previous_fetch": "2026-11-27T11:07:27Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
-   "added": [
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [],
+   "removed": [
     "Get up to $80 in BTC and save big this Black Friday."
+   ]
+  },
+  {
+   "id": "metamask",
+   "name": "MetaMask",
+   "url": "https://metamask.io/",
+   "previous_fetch": "2026-11-13T09:49:15Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [
+    "In-depth charts, order books, limit orders, and advanced order types. Built for fast execution, one tap away."
+   ],
+   "removed": []
+  },
+  {
+   "id": "cryptoquant",
+   "name": "CryptoQuant",
+   "url": "https://cryptoquant.com/pricing",
+   "previous_fetch": "2026-11-20T10:15:30Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [
+    "$29",
+    "$99",
+    "$799"
    ],
    "removed": [
-    "Last 3 days: Get up to $80 in BTC and save big."
+    "$20.30",
+    "$59.40"
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-11-29T10:45:45Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
    "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
-    "Get Free Demo"
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ],
    "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get Free Demo"
+   ]
+  },
+  {
+   "id": "kubera",
+   "name": "Kubera",
+   "url": "https://www.kubera.com/",
+   "previous_fetch": "2026-11-28T10:41:40Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [],
+   "removed": [
+    "Unlimited portfolios",
+    "Unlimited users",
+    "Unlimited documents",
+    "Unlimited AI agent operations"
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-11-27T11:07:27Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
-   "added": [
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
+   "added": [],
+   "removed": [
     "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
-   ],
-   "removed": []
+   ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-11-29T10:45:45Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
    "added": [
+    "$2.91M",
+    "$0.0029",
+    "$1.53M",
+    "$6.65M",
+    "$0.0066",
+    "$1.37M"
+   ],
+   "removed": [
     "$17.86M",
     "$0.0178",
     "$4.13M",
     "$1.44M",
     "$0.0014",
     "$1.26M"
-   ],
-   "removed": [
-    "$287.40K",
-    "$0.0011",
-    "$1.88M",
-    "$53.16M",
-    "$1.0011",
-    "$48.87M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-11-29T10:45:45Z",
-   "fetched_at": "2026-11-30T11:59:09Z",
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-01T19:40:32Z",
    "added": [
-    "$2.094T",
-    "$59.033B"
+    "$2.162T",
+    "$80.776B"
    ],
    "removed": [
-    "$2.076T",
-    "$36.514B"
+    "$2.094T",
+    "$59.033B"
    ]
   }
  ],
@@ -149,12 +220,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpp8h3akc7', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
-  },
-  {
-   "id": "glassnode",
-   "url": "https://studio.glassnode.com/pricing",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpr9yb3cui', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "arkham",
