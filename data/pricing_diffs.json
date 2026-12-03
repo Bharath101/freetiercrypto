@@ -1,197 +1,164 @@
 {
- "checked_at": "2026-12-01T19:40:32Z",
+ "checked_at": "2026-12-03T00:47:59Z",
  "checked": 67,
- "unchanged": 41,
+ "unchanged": 44,
  "baselined": [],
  "changed": [
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
    "added": [
-    "$2.162T",
-    "$80.776B"
+    "$2.125T",
+    "$59.6B"
    ],
    "removed": [
-    "$2.094T",
-    "$59.033B"
+    "$2.162T",
+    "$80.776B"
    ]
   },
   {
-   "id": "coinmarketcap",
-   "name": "CoinMarketCap (API)",
-   "url": "https://coinmarketcap.com/api/pricing/",
-   "previous_fetch": "2026-11-23T10:58:39Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
+   "id": "coinglass",
+   "name": "CoinGlass",
+   "url": "https://www.coinglass.com/pricing",
+   "previous_fetch": "2026-11-11T09:40:11Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
    "added": [
-    "🎉 10% off all yearly plans with code at checkout"
+    "$29",
+    "$348",
+    "$72",
+    "$79",
+    "$948",
+    "$192",
+    "$299",
+    "$3,588",
+    "$960",
+    "$699",
+    "$8,388",
+    "$2,160"
    ],
-   "removed": []
+   "removed": [
+    "Annual and 2-year billing · All four plans, Hobbyist to Professional",
+    "$273",
+    "- Save $147 (35% off)",
+    "$22.75",
+    "$741",
+    "- Save $399 (35% off)",
+    "$61.75",
+    "$2,956",
+    "- Save $1,592 (35% off)",
+    "$246.33",
+    "$6,856",
+    "- Save $3,692 (35% off)",
+    "$571.33",
+    "Does monthly billing get the Black Friday discount?",
+    "No. Black Friday prices apply to annual billing (35% off) and 2-year billing (50% off).",
+    "I already have a plan. Can I use the offer?",
+    "Your plan doesn't renew automatically. To keep access, renew at the regular price.",
+    "With a one-time payment in crypto."
+   ]
   },
   {
    "id": "cryptohopper",
    "name": "Cryptohopper",
    "url": "https://www.cryptohopper.com/pricing",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [],
-   "removed": []
-  },
-  {
-   "id": "bitsgap",
-   "name": "Bitsgap",
-   "url": "https://bitsgap.com/pricing",
-   "previous_fetch": "2026-11-20T10:15:30Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [
-    "$55",
-    "You save $168 a year",
-    "$119",
-    "You save $360 a year"
-   ],
-   "removed": [
-    "$35",
-    "You save $414 a year",
-    "$75",
-    "You save $894 a year"
-   ]
-  },
-  {
-   "id": "cointracking",
-   "name": "CoinTracking",
-   "url": "https://cointracking.info/pricing/",
-   "previous_fetch": "2026-11-23T10:58:39Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
    "added": [],
    "removed": [
-    "$41.99/year",
-    "â¬32.99/year",
-    "$124.99/year",
-    "â¬94.99/year",
-    "from $179.99/year",
-    "from â¬149.99/year",
-    "$1,439.20"
-   ]
-  },
-  {
-   "id": "ledger",
-   "name": "Ledger",
-   "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [],
-   "removed": [
-    "Get up to $80 in BTC and save big this Black Friday."
-   ]
-  },
-  {
-   "id": "metamask",
-   "name": "MetaMask",
-   "url": "https://metamask.io/",
-   "previous_fetch": "2026-11-13T09:49:15Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [
-    "In-depth charts, order books, limit orders, and advanced order types. Built for fast execution, one tap away."
-   ],
-   "removed": []
-  },
-  {
-   "id": "cryptoquant",
-   "name": "CryptoQuant",
-   "url": "https://cryptoquant.com/pricing",
-   "previous_fetch": "2026-11-20T10:15:30Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [
-    "$29",
-    "$99",
-    "$799"
-   ],
-   "removed": [
-    "$20.30",
-    "$59.40"
+    "Black Friday: a full year of Hero for $903 with code BF30. That is $645 less than paying monthly. Ends December 1.",
+    "See yearly plans",
+    "30% off your first payment on every plan",
+    "A full year of Hero for $903 with code BF30. That is $645 less than paying monthly. Ends December 1."
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
    "added": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ],
-   "removed": [
     "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
     "Get Free Demo"
+   ],
+   "removed": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ]
   },
   {
    "id": "kubera",
    "name": "Kubera",
    "url": "https://www.kubera.com/",
-   "previous_fetch": "2026-11-28T10:41:40Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [],
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
+   "added": [
+    "Your trial is Kubera Black, fully loaded.",
+    "Keep it when the trial ends, or switch to Essentials."
+   ],
    "removed": [
-    "Unlimited portfolios",
-    "Unlimited users",
-    "Unlimited documents",
-    "Unlimited AI agent operations"
+    "Try all the features during your trial.",
+    "Choose your subscription plan when the trial ends."
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
-   "added": [],
-   "removed": [
-    "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
-   ]
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
+   "added": [
+    "ApeCoin exploit on ApeChain inflates 1 APE into 268 million and unlocks $9.87 million in staked APE"
+   ],
+   "removed": []
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
    "added": [
+    "$9.47M",
+    "$0.0094",
+    "$2.10M",
+    "$2.45M",
+    "$0.1580",
+    "$1.72M"
+   ],
+   "removed": [
     "$2.91M",
     "$0.0029",
     "$1.53M",
     "$6.65M",
     "$0.0066",
     "$1.37M"
-   ],
-   "removed": [
-    "$17.86M",
-    "$0.0178",
-    "$4.13M",
-    "$1.44M",
-    "$0.0014",
-    "$1.26M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-11-30T11:59:09Z",
-   "fetched_at": "2026-12-01T19:40:32Z",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-03T00:47:59Z",
    "added": [
-    "$2.162T",
-    "$80.776B"
+    "$2.125T",
+    "$59.6B"
    ],
    "removed": [
-    "$2.094T",
-    "$59.033B"
+    "$2.162T",
+    "$80.776B"
    ]
   }
  ],
  "failed": [
+  {
+   "id": "trendspider",
+   "url": "https://trendspider.com/pricing/",
+   "error": "fetch_chrome: bot challenge page"
+  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -220,7 +187,12 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpr9yb3cui', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmppfqsodyx/Default'"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "arkham",
@@ -250,7 +222,7 @@
   {
    "id": "axiom",
    "url": "https://docs.axiom.trade/getting-started/fees/axiom-fees",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://docs.axiom.trade/getting-started/fees/axiom-fees"
+   "error": "fetch_http: only 0 pricing lines"
   },
   {
    "id": "photon",

@@ -1,8 +1,8 @@
 {
  "id": "whalealert",
  "url": "https://whale-alert.io/pricing",
- "fetched_at": "2026-12-01T19:40:32Z",
- "sha256": "920ead769f05bf59d4c5ff3677b482b0171d9542eda504597abe4bf59ee62f0c",
+ "fetched_at": "2026-12-03T00:47:59Z",
+ "sha256": "7ced3d608b6f38fdfe422505516f41d2c2048b1caa663085853bdb94fcce0413",
  "lines": [
   "Home | Whale Alert",
   "Alerts",
@@ -14,6 +14,7 @@
   "Create your own custom alerts -",
   "Free Trial",
   "Explore More Alerts",
+  "ApeCoin exploit on ApeChain inflates 1 APE into 268 million and unlocks $9.87 million in staked APE",
   "The Whale Alert dashboard is the only tool you need to stay up to date",
   "with important crypto transactions, live analytics and breaking news.",
   "Transactions",

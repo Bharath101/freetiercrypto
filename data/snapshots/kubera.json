@@ -1,14 +1,14 @@
 {
  "id": "kubera",
  "url": "https://www.kubera.com/",
- "fetched_at": "2026-12-01T19:40:32Z",
- "sha256": "14fb5f076b2025a037d779334be880f648fb67c1e1a692a9463f38332270affa",
+ "fetched_at": "2026-12-03T00:47:59Z",
+ "sha256": "d314196b0a09570660070014d5a3c8e5ecfdb17df530aac75f9863267f8c35f8",
  "lines": [
   "$2500/year.",
   "1:1 Zoom calls with your dedicated expert",
   "$2500",
   "$250",
-  "Try all the features during your trial.",
-  "Choose your subscription plan when the trial ends."
+  "Your trial is Kubera Black, fully loaded.",
+  "Keep it when the trial ends, or switch to Essentials."
  ]
 }
