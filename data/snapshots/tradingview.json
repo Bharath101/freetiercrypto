@@ -1,10 +1,11 @@
 {
  "id": "tradingview",
  "url": "https://www.tradingview.com/pricing/",
- "fetched_at": "2026-11-24T12:45:27Z",
- "sha256": "cebfad2a47e9e9d752882a267f197bfbed064f0ff11d6f5b0a9a267be0a373c4",
+ "fetched_at": "2026-12-04T03:24:59Z",
+ "sha256": "624f815afae0491a4a2bbb724cbd05df0fcce6b17b0bec7ea6753e56249249ef",
  "lines": [
-  "+1 free month",
+  "Free, until you’re ready",
+  "No credit card needed",
   "Monthly",
   "Special price: $12.95 / mo",
   "billed annually",

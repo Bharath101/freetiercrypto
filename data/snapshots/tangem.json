@@ -1,8 +1,8 @@
 {
  "id": "tangem",
  "url": "https://tangem.com/en/pricing/",
- "fetched_at": "2026-11-27T11:07:27Z",
- "sha256": "f3a1da38e257a25a8459d9748ec1332bcf06d695253323d62422b13b18d50c3d",
+ "fetched_at": "2026-12-04T03:24:59Z",
+ "sha256": "95284dc84caba7e6f15437745bf699833e107f40f31f0469f960076fa47b8b1b",
  "lines": [
   "Tangem Wallet Pricing – 2 & 3 Card and Ring Packs with Free App",
   "$69.90",
@@ -13,7 +13,7 @@
   "$0.00",
   "Free standard shipping for all orders above $100.00 (VAT excl).",
   "Free application",
-  "Standard shipping is free for all orders above $89 or €89 (VAT excluded). Select your country above to see the shipping cost and estimated delivery date for your order.",
+  "Standard shipping is free for all orders above $89 (VAT excluded) or €89 (VAT included). Select your country above to see the shipping cost and estimated delivery date for your order.",
   "Yearly Recap 2025"
  ]
 }

@@ -1,164 +1,171 @@
 {
- "checked_at": "2026-12-03T00:47:59Z",
+ "checked_at": "2026-12-04T03:24:59Z",
  "checked": 67,
- "unchanged": 44,
+ "unchanged": 40,
  "baselined": [],
  "changed": [
+  {
+   "id": "tradingview",
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/pricing/",
+   "previous_fetch": "2026-11-24T12:45:27Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
+   "added": [
+    "Free, until you’re ready",
+    "No credit card needed"
+   ],
+   "removed": [
+    "+1 free month"
+   ]
+  },
+  {
+   "id": "trendspider",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/pricing/",
+   "previous_fetch": "2026-11-30T11:59:09Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
+   "added": [
+    "14-day trial for",
+    "$1",
+    "$1.4K",
+    "in free add-ons",
+    "Free add-ons include 3 months of Sidekick Plus AI and SignalStack Pro (a $1,407 value)",
+    "Start a Trial (14 Days)",
+    "BUY NOW (1 Mo. Free)",
+    "/mo paid yearly",
+    "paid yearly"
+   ],
+   "removed": [
+    "FREE",
+    ", a $938 value."
+   ]
+  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
+   "previous_fetch": "2026-12-03T00:47:59Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
    "added": [
-    "$2.125T",
-    "$59.6B"
+    "$1.968T",
+    "$224.997B"
    ],
    "removed": [
-    "$2.162T",
-    "$80.776B"
+    "$2.125T",
+    "$59.6B"
    ]
   },
   {
-   "id": "coinglass",
-   "name": "CoinGlass",
-   "url": "https://www.coinglass.com/pricing",
-   "previous_fetch": "2026-11-11T09:40:11Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
+   "id": "threecommas",
+   "name": "3Commas",
+   "url": "https://3commas.io/pricing",
+   "previous_fetch": "2026-11-27T11:07:27Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
    "added": [
-    "$29",
-    "$348",
-    "$72",
-    "$79",
-    "$948",
-    "$192",
-    "$299",
-    "$3,588",
-    "$960",
-    "$699",
-    "$8,388",
-    "$2,160"
+    "$38",
+    "$144",
+    "$105",
+    "$420"
    ],
    "removed": [
-    "Annual and 2-year billing · All four plans, Hobbyist to Professional",
-    "$273",
-    "- Save $147 (35% off)",
-    "$22.75",
-    "$741",
-    "- Save $399 (35% off)",
-    "$61.75",
-    "$2,956",
-    "- Save $1,592 (35% off)",
-    "$246.33",
-    "$6,856",
-    "- Save $3,692 (35% off)",
-    "$571.33",
-    "Does monthly billing get the Black Friday discount?",
-    "No. Black Friday prices apply to annual billing (35% off) and 2-year billing (50% off).",
-    "I already have a plan. Can I use the offer?",
-    "Your plan doesn't renew automatically. To keep access, renew at the regular price.",
-    "With a one-time payment in crypto."
+    "Yearly plans.",
+    "$30",
+    "$240",
+    "4.8 months free",
+    "$84",
+    "$672"
    ]
   },
   {
    "id": "cryptohopper",
    "name": "Cryptohopper",
    "url": "https://www.cryptohopper.com/pricing",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
+   "previous_fetch": "2026-12-03T00:47:59Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
+   "added": [],
+   "removed": []
+  },
+  {
+   "id": "wundertrading",
+   "name": "WunderTrading",
+   "url": "https://wundertrading.com/en/pricing",
+   "previous_fetch": "2026-11-25T11:31:48Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
    "added": [],
    "removed": [
-    "Black Friday: a full year of Hero for $903 with code BF30. That is $645 less than paying monthly. Ends December 1.",
-    "See yearly plans",
-    "30% off your first payment on every plan",
-    "A full year of Hero for $903 with code BF30. That is $645 less than paying monthly. Ends December 1."
+    "Yearly plans."
+   ]
+  },
+  {
+   "id": "summ",
+   "name": "Summ (formerly Crypto Tax Calculator)",
+   "url": "https://summ.com/pricing",
+   "previous_fetch": "2026-11-25T11:31:48Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
+   "added": [
+    "$49",
+    "$99",
+    "$249",
+    "$499"
+   ],
+   "removed": []
+  },
+  {
+   "id": "tangem",
+   "name": "Tangem",
+   "url": "https://tangem.com/en/pricing/",
+   "previous_fetch": "2026-11-27T11:07:27Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
+   "added": [
+    "Standard shipping is free for all orders above $89 (VAT excluded) or €89 (VAT included). Select your country above to see the shipping cost and estimated delivery date for your order."
+   ],
+   "removed": [
+    "Standard shipping is free for all orders above $89 or €89 (VAT excluded). Select your country above to see the shipping cost and estimated delivery date for your order."
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
+   "previous_fetch": "2026-12-03T00:47:59Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
    "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
+   ],
+   "removed": [
     "Get Free Demo"
-   ],
-   "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ]
-  },
-  {
-   "id": "kubera",
-   "name": "Kubera",
-   "url": "https://www.kubera.com/",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
-   "added": [
-    "Your trial is Kubera Black, fully loaded.",
-    "Keep it when the trial ends, or switch to Essentials."
-   ],
-   "removed": [
-    "Try all the features during your trial.",
-    "Choose your subscription plan when the trial ends."
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
+   "previous_fetch": "2026-12-03T00:47:59Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
    "added": [
-    "ApeCoin exploit on ApeChain inflates 1 APE into 268 million and unlocks $9.87 million in staked APE"
-   ],
-   "removed": []
-  },
-  {
-   "id": "dextools",
-   "name": "DEXTools",
-   "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
-   "added": [
-    "$9.47M",
-    "$0.0094",
-    "$2.10M",
-    "$2.45M",
-    "$0.1580",
-    "$1.72M"
+    "Bitcoin, Ethereum and XRP Extend Selloff as Quantum Fears Trigger $1.6B in Liquidations"
    ],
    "removed": [
-    "$2.91M",
-    "$0.0029",
-    "$1.53M",
-    "$6.65M",
-    "$0.0066",
-    "$1.37M"
+    "ApeCoin exploit on ApeChain inflates 1 APE into 268 million and unlocks $9.87 million in staked APE"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-03T00:47:59Z",
+   "previous_fetch": "2026-12-03T00:47:59Z",
+   "fetched_at": "2026-12-04T03:24:59Z",
    "added": [
-    "$2.125T",
-    "$59.6B"
+    "$1.968T",
+    "$224.997B"
    ],
    "removed": [
-    "$2.162T",
-    "$80.776B"
+    "$2.125T",
+    "$59.6B"
    ]
   }
  ],
  "failed": [
-  {
-   "id": "trendspider",
-   "url": "https://trendspider.com/pricing/",
-   "error": "fetch_chrome: bot challenge page"
-  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -187,7 +194,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmppfqsodyx/Default'"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpp2ymn5_z', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -203,6 +210,16 @@
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
+  },
+  {
+   "id": "bubblemaps",
+   "url": "https://pro.bubblemaps.io/api/plans",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
+   "id": "dextools",
+   "url": "https://www.dextools.io/app/en/pricing",
+   "error": "fetch_http: only 0 pricing lines"
   },
   {
    "id": "rango",
