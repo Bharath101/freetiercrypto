@@ -1,14 +1,12 @@
 {
  "id": "dune",
  "url": "https://dune.com/pricing",
- "fetched_at": "2026-11-05T09:41:23Z",
- "sha256": "bf5e0ba39e9d2e27354d4c8d20539a17c18e5401f3bc37d823a32eaa65f2ba92",
+ "fetched_at": "2026-12-05T10:59:12Z",
+ "sha256": "9f14bed599ed11256b6eb9956cae597a1bd888e233f1f122561b6065bb771822",
  "lines": [
   "How does the monthly request limit work?",
   "What happens if I exceed my monthly limit?",
   "Can I change my plan anytime?",
-  "Do you offer annual discounts?",
-  "Alerts",
-  "Upgrade plan"
+  "Do you offer annual discounts?"
  ]
 }
