@@ -1,101 +1,106 @@
 {
- "checked_at": "2026-12-05T10:59:12Z",
+ "checked_at": "2026-12-06T10:40:00Z",
  "checked": 67,
- "unchanged": 46,
+ "unchanged": 47,
  "baselined": [],
  "changed": [
+  {
+   "id": "trendspider",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/pricing/",
+   "previous_fetch": "2026-12-04T03:24:59Z",
+   "fetched_at": "2026-12-06T10:40:00Z",
+   "added": [
+    "Start a $1 Trial",
+    "Skip Trial & Save",
+    "Select this plan",
+    "3 months of Sidekick AI Plus ($387) + SignalStack Pro Order Routing ($1,020): $1,407 combined total value. Activation required in-platform after signup or via your purchase email."
+   ],
+   "removed": [
+    "Start a Trial (14 Days)",
+    "BUY NOW (1 Mo. Free)"
+   ]
+  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-05T10:59:12Z",
+   "previous_fetch": "2026-12-05T10:59:12Z",
+   "fetched_at": "2026-12-06T10:40:00Z",
    "added": [
-    "$1.718T",
-    "$216.318B"
+    "$1.692T",
+    "$156.352B"
    ],
    "removed": [
-    "$1.968T",
-    "$224.997B"
+    "$1.718T",
+    "$216.318B"
    ]
   },
   {
-   "id": "cryptohopper",
-   "name": "Cryptohopper",
-   "url": "https://www.cryptohopper.com/pricing",
+   "id": "santiment",
+   "name": "Santiment (Sanbase)",
+   "url": "https://app.santiment.net/pricing",
    "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-05T10:59:12Z",
-   "added": [],
-   "removed": []
-  },
-  {
-   "id": "dune",
-   "name": "Dune",
-   "url": "https://dune.com/pricing",
-   "previous_fetch": "2026-11-05T09:41:23Z",
-   "fetched_at": "2026-12-05T10:59:12Z",
-   "added": [],
+   "fetched_at": "2026-12-06T10:40:00Z",
+   "added": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
+   ],
    "removed": [
-    "Alerts",
-    "Upgrade plan"
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-05T10:59:12Z",
-   "added": [],
-   "removed": [
-    "Bitcoin, Ethereum and XRP Extend Selloff as Quantum Fears Trigger $1.6B in Liquidations"
-   ]
+   "previous_fetch": "2026-12-05T10:59:12Z",
+   "fetched_at": "2026-12-06T10:40:00Z",
+   "added": [
+    "Bitcoin Crash To $36K Possible as Capitulation Deepens"
+   ],
+   "removed": []
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-03T00:47:59Z",
-   "fetched_at": "2026-12-05T10:59:12Z",
+   "previous_fetch": "2026-12-05T10:59:12Z",
+   "fetched_at": "2026-12-06T10:40:00Z",
    "added": [
+    "$5.22M",
+    "$0.0052",
+    "$778.62K",
+    "$203.70K",
+    "$0.0₃2038",
+    "$293.24K"
+   ],
+   "removed": [
     "$53.17M",
     "$1.0013",
     "$61.26M",
     "$202.27M",
     "$43.77K",
     "$8.60M"
-   ],
-   "removed": [
-    "$9.47M",
-    "$0.0094",
-    "$2.10M",
-    "$2.45M",
-    "$0.1580",
-    "$1.72M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-05T10:59:12Z",
+   "previous_fetch": "2026-12-05T10:59:12Z",
+   "fetched_at": "2026-12-06T10:40:00Z",
    "added": [
-    "$1.718T",
-    "$216.318B"
+    "$1.692T",
+    "$156.352B"
    ],
    "removed": [
-    "$1.968T",
-    "$224.997B"
+    "$1.718T",
+    "$216.318B"
    ]
   }
  ],
  "failed": [
-  {
-   "id": "trendspider",
-   "url": "https://trendspider.com/pricing/",
-   "error": "fetch_chrome: bot challenge page"
-  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -124,7 +129,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmphi1kws3j', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpor687tp3', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
