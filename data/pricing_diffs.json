@@ -1,106 +1,259 @@
 {
- "checked_at": "2026-12-06T10:40:00Z",
+ "checked_at": "2026-12-07T11:52:21Z",
  "checked": 67,
- "unchanged": 47,
+ "unchanged": 42,
  "baselined": [],
  "changed": [
   {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
+   "id": "tradingview",
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/pricing/",
    "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-06T10:40:00Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
    "added": [
-    "Start a $1 Trial",
-    "Skip Trial & Save",
-    "Select this plan",
-    "3 months of Sidekick AI Plus ($387) + SignalStack Pro Order Routing ($1,020): $1,407 combined total value. Activation required in-platform after signup or via your purchase email."
+    "100 AI Screener scans per month",
+    "30 Pine Screener scans per month",
+    "150 AI Screener scans per month",
+    "60 Pine Screener scans per month",
+    "250 AI Screener scans per month",
+    "500 AI Screener scans per month",
+    "Unlimited",
+    "AI Screener scans per month",
+    "Pine Screener scans per month"
    ],
-   "removed": [
-    "Start a Trial (14 Days)",
-    "BUY NOW (1 Mo. Free)"
-   ]
+   "removed": []
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-05T10:59:12Z",
-   "fetched_at": "2026-12-06T10:40:00Z",
+   "previous_fetch": "2026-12-06T10:40:00Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
    "added": [
-    "$1.692T",
-    "$156.352B"
+    "$1.808T",
+    "$105.142B",
+    "your first annual or monthly plan",
+    "$35",
+    "Or billed yearly $29/mo",
+    "$129",
+    "Or billed yearly $103.2/mo",
+    "$499",
+    "Or billed yearly $399.2/mo",
+    "$999",
+    "Or billed yearly $799.2/mo",
+    "$29",
+    "Save $72",
+    "Billed yearly:",
+    "$348/year",
+    "$103.2",
+    "Save $310",
+    "$1,238/year",
+    "$399.2",
+    "Save $1,198",
+    "$4,790/year",
+    "$799.2",
+    "Save $2,398",
+    "$9,590/year"
    ],
    "removed": [
-    "$1.718T",
-    "$216.318B"
+    "$1.692T",
+    "$156.352B",
+    "$28",
+    "Save $7",
+    "Renews at $35/month",
+    "$103.20",
+    "Save $25.80",
+    "Renews at $129/month",
+    "$399.20",
+    "Save $99.80",
+    "Renews at $499/month",
+    "$799.20",
+    "Save $199.80",
+    "Renews at $999/month",
+    "Yearly −17%",
+    "$23.20",
+    "Save $141.60",
+    "$278.40",
+    "Renews at $348/year",
+    "Yearly −20%",
+    "$82.53",
+    "Save $557.60",
+    "$990.40",
+    "Renews at $1,238/year",
+    "$319.33",
+    "Save $2,156",
+    "$3,832",
+    "Renews at $4,790/year",
+    "$639.33",
+    "Save $4,316",
+    "$7,672",
+    "Renews at $9,590/year",
+    "Save up to 36% on Premium & API plans, plus unlock exclusive partner perks with an annual subscription."
+   ]
+  },
+  {
+   "id": "haasonline",
+   "name": "HaasOnline",
+   "url": "https://haasonline.com/pricing/",
+   "previous_fetch": "2026-11-13T09:49:15Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
+   "added": [
+    "Price Alerts on Your Charts: Get Notified When Price Hits Your Line"
+   ],
+   "removed": []
+  },
+  {
+   "id": "tokentax",
+   "name": "TokenTax",
+   "url": "https://tokentax.co/pricing",
+   "previous_fetch": "2026-11-26T11:13:41Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
+   "added": [],
+   "removed": [
+    "Get 15% off any plan with code"
+   ]
+  },
+  {
+   "id": "tangem",
+   "name": "Tangem",
+   "url": "https://tangem.com/en/pricing/",
+   "previous_fetch": "2026-12-04T03:24:59Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
+   "added": [
+    "$20 in Bitcoin",
+    "Free BTC on every wallet you order",
+    "Free shipping",
+    "Standard shipping is free for all orders above $94 (VAT excluded) or €94 (VAT included). Select your country above to see the shipping cost and estimated delivery date for your order."
+   ],
+   "removed": [
+    "Standard shipping is free for all orders above $89 (VAT excluded) or €89 (VAT included). Select your country above to see the shipping cost and estimated delivery date for your order."
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-06T10:40:00Z",
+   "previous_fetch": "2026-12-06T10:40:00Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
    "added": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ],
-   "removed": [
     "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
     "Get free demo"
+   ],
+   "removed": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-05T10:59:12Z",
-   "fetched_at": "2026-12-06T10:40:00Z",
+   "previous_fetch": "2026-12-06T10:40:00Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
    "added": [
-    "Bitcoin Crash To $36K Possible as Capitulation Deepens"
+    "CoinEx founder warns Bitcoin may fall to $20K-$30K and not set a new high until after the 2028 halving"
    ],
-   "removed": []
+   "removed": [
+    "Bitcoin Crash To $36K Possible as Capitulation Deepens"
+   ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-05T10:59:12Z",
-   "fetched_at": "2026-12-06T10:40:00Z",
+   "previous_fetch": "2026-12-06T10:40:00Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
    "added": [
+    "$8.51M",
+    "$0.0085",
+    "$2.05M",
+    "$35.70M",
+    "$0.1700",
+    "$979.53K"
+   ],
+   "removed": [
     "$5.22M",
     "$0.0052",
     "$778.62K",
     "$203.70K",
     "$0.0₃2038",
     "$293.24K"
-   ],
-   "removed": [
-    "$53.17M",
-    "$1.0013",
-    "$61.26M",
-    "$202.27M",
-    "$43.77K",
-    "$8.60M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-05T10:59:12Z",
-   "fetched_at": "2026-12-06T10:40:00Z",
+   "previous_fetch": "2026-12-06T10:40:00Z",
+   "fetched_at": "2026-12-07T11:52:21Z",
    "added": [
-    "$1.692T",
-    "$156.352B"
+    "$1.808T",
+    "$105.142B",
+    "your first annual or monthly plan",
+    "$35",
+    "Or billed yearly $29/mo",
+    "$129",
+    "Or billed yearly $103.2/mo",
+    "$499",
+    "Or billed yearly $399.2/mo",
+    "$999",
+    "Or billed yearly $799.2/mo",
+    "$29",
+    "Save $72",
+    "Billed yearly:",
+    "$348/year",
+    "$103.2",
+    "Save $310",
+    "$1,238/year",
+    "$399.2",
+    "Save $1,198",
+    "$4,790/year",
+    "$799.2",
+    "Save $2,398",
+    "$9,590/year"
    ],
    "removed": [
-    "$1.718T",
-    "$216.318B"
+    "$1.692T",
+    "$156.352B",
+    "$28",
+    "Save $7",
+    "Renews at $35/month",
+    "$103.20",
+    "Save $25.80",
+    "Renews at $129/month",
+    "$399.20",
+    "Save $99.80",
+    "Renews at $499/month",
+    "$799.20",
+    "Save $199.80",
+    "Renews at $999/month",
+    "Yearly −17%",
+    "$23.20",
+    "Save $141.60",
+    "$278.40",
+    "Renews at $348/year",
+    "Yearly −20%",
+    "$82.53",
+    "Save $557.60",
+    "$990.40",
+    "Renews at $1,238/year",
+    "$319.33",
+    "Save $2,156",
+    "$3,832",
+    "Renews at $4,790/year",
+    "$639.33",
+    "Save $4,316",
+    "$7,672",
+    "Renews at $9,590/year",
+    "Save up to 36% on Premium & API plans, plus unlock exclusive partner perks with an annual subscription."
    ]
   }
  ],
  "failed": [
+  {
+   "id": "trendspider",
+   "url": "https://trendspider.com/pricing/",
+   "error": "fetch_chrome: bot challenge page"
+  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -129,7 +282,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpor687tp3', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpqe9dhnre', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -145,6 +298,11 @@
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
+  },
+  {
+   "id": "oneinch",
+   "url": "https://business.1inch.com/portal/pricing",
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpgd6f0m0u', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
