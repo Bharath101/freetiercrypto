@@ -1,10 +1,11 @@
 {
  "id": "bitsgap",
  "url": "https://bitsgap.com/pricing",
- "fetched_at": "2026-12-01T19:40:32Z",
- "sha256": "93e57b27b7a28762c7ef297e7ffef99854fd293557db96722a71d147ec020caf",
+ "fetched_at": "2026-12-08T13:30:48Z",
+ "sha256": "d11ec8646f4d0d63a4ced4db23eee331e8dd153d469066c4270b1242aadaf9d8",
  "lines": [
   "Plans & Pricing. Starting at $ 23/mo | Bitsgap",
+  "Try 7 days free",
   "All Bitsgap pricing plans come with a 7‑day free trial on the PRO plan.",
   "No credit card required.",
   "$23",
