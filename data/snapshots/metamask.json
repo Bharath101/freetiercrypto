@@ -1,12 +1,11 @@
 {
  "id": "metamask",
  "url": "https://metamask.io/",
- "fetched_at": "2026-12-01T19:40:32Z",
- "sha256": "c5e9b10a1bdb5e8f5a0dcbf86ba4bf69d6b856111e83ca69d15723153be93b21",
+ "fetched_at": "2026-12-09T15:11:59Z",
+ "sha256": "93986b096ecc328517dea6ae0509162ed1146977e796d20955ae9bbc92178c6e",
  "lines": [
   "Transaction Shield",
   "Community Calls",
-  "The Perps Trading Competition is back with double the prize pool. Compete for your share of up to $100K in mUSD.",
   "In-depth charts, order books, limit orders, and advanced order types. Built for fast execution, one tap away.",
   "Pro order types - Limit, Stop, Chase, Scale, TWAP",
   "markets open, humans on call",

@@ -1,140 +1,98 @@
 {
- "checked_at": "2026-12-08T13:30:48Z",
+ "checked_at": "2026-12-09T15:11:59Z",
  "checked": 67,
- "unchanged": 45,
+ "unchanged": 46,
  "baselined": [],
  "changed": [
-  {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-06T10:40:00Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
-   "added": [
-    "Take a 10-day test drive for $1, or skip the trial to save even more. Either way, lock in up to",
-    "65% off your first year before prices go up. Plus, get free options data",
-    "($114/yr value).",
-    "Try (10 Days for $1)",
-    "Trial and renewal terms:"
-   ],
-   "removed": [
-    "14-day trial for",
-    "$1",
-    "$1.4K",
-    "in free add-ons",
-    "Free add-ons include 3 months of Sidekick Plus AI and SignalStack Pro (a $1,407 value)",
-    "Start a $1 Trial",
-    "Skip Trial & Save",
-    "Select this plan",
-    "3 months of Sidekick AI Plus ($387) + SignalStack Pro Order Routing ($1,020): $1,407 combined total value. Activation required in-platform after signup or via your purchase email."
-   ]
-  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
+   "previous_fetch": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-09T15:11:59Z",
    "added": [
+    "$1.863T",
+    "$74.223B"
+   ],
+   "removed": [
     "$1.792T",
     "$84.688B"
-   ],
-   "removed": [
-    "$1.808T",
-    "$105.142B"
    ]
   },
   {
-   "id": "lunarcrush",
-   "name": "LunarCrush",
-   "url": "https://lunarcrush.com/pricing",
-   "previous_fetch": "2026-11-26T11:13:41Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
-   "added": [
-    "$90",
-    "$864",
-    "vs daily. Billed monthly, $2.95 a day.",
-    "vs daily. Billed yearly, $72 a month.",
-    "$300",
-    "$2,880",
-    "vs daily. Billed monthly, $9.84 a day.",
-    "vs daily. Billed yearly, $240 a month.",
-    "$900",
-    "$8,640",
-    "vs daily. Billed monthly, $29.51 a day.",
-    "vs daily. Billed yearly, $720 a month."
-   ],
-   "removed": [
-    "$2.95",
-    "$2.37",
-    "Save 40% vs daily. $90 billed monthly.",
-    "Save 52% vs daily. $864 billed yearly.",
-    "$9.84",
-    "$7.89",
-    "Save 33% vs daily. $300 billed monthly.",
-    "Save 47% vs daily. $2,880 billed yearly.",
-    "$29.51",
-    "$23.67",
-    "Save 33% vs daily. $900 billed monthly.",
-    "Save 47% vs daily. $8,640 billed yearly."
-   ]
-  },
-  {
-   "id": "bitsgap",
-   "name": "Bitsgap",
-   "url": "https://bitsgap.com/pricing",
+   "id": "metamask",
+   "name": "MetaMask",
+   "url": "https://metamask.io/",
    "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
-   "added": [
-    "Try 7 days free"
-   ],
-   "removed": []
-  },
-  {
-   "id": "whalealert",
-   "name": "Whale Alert",
-   "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-09T15:11:59Z",
    "added": [],
    "removed": [
-    "CoinEx founder warns Bitcoin may fall to $20K-$30K and not set a new high until after the 2028 halving"
+    "The Perps Trading Competition is back with double the prize pool. Compete for your share of up to $100K in mUSD."
+   ]
+  },
+  {
+   "id": "santiment",
+   "name": "Santiment (Sanbase)",
+   "url": "https://app.santiment.net/pricing",
+   "previous_fetch": "2026-12-07T11:52:21Z",
+   "fetched_at": "2026-12-09T15:11:59Z",
+   "added": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
+   ],
+   "removed": [
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
+   ]
+  },
+  {
+   "id": "dune",
+   "name": "Dune",
+   "url": "https://dune.com/pricing",
+   "previous_fetch": "2026-12-05T10:59:12Z",
+   "fetched_at": "2026-12-09T15:11:59Z",
+   "added": [
+    "How does the monthly credit limit work?"
+   ],
+   "removed": [
+    "How does the monthly request limit work?"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
+   "previous_fetch": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-09T15:11:59Z",
    "added": [
+    "$35.48M",
+    "$0.0088",
+    "$1.44M",
+    "$53.01M",
+    "$0.9983",
+    "$27.65M"
+   ],
+   "removed": [
     "$8.48M",
+    "$0.0085",
     "$1.13M",
     "$213.27K",
     "$0.0₃2140",
     "$264.82K"
-   ],
-   "removed": [
-    "$8.51M",
-    "$2.05M",
-    "$35.70M",
-    "$0.1700",
-    "$979.53K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-08T13:30:48Z",
+   "previous_fetch": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-09T15:11:59Z",
    "added": [
-    "$1.792T",
-    "$84.688B"
+    "$1.863T",
+    "$74.223B"
    ],
    "removed": [
-    "$1.808T",
-    "$105.142B"
+    "$1.792T",
+    "$84.688B"
    ]
   }
  ],
@@ -167,7 +125,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp0b999vaq', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpupv24rje', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -185,9 +143,9 @@
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
   },
   {
-   "id": "bubblemaps",
-   "url": "https://pro.bubblemaps.io/api/plans",
-   "error": "fetch_http: only 0 pricing lines"
+   "id": "oneinch",
+   "url": "https://business.1inch.com/portal/pricing",
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpnfjwutn3', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
