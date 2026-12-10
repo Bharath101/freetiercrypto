@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T15:11:59Z",
+ "checked_at": "2026-12-10T17:03:51Z",
  "checked": 67,
  "unchanged": 46,
  "baselined": [],
@@ -8,91 +8,117 @@
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-08T13:30:48Z",
-   "fetched_at": "2026-12-09T15:11:59Z",
+   "previous_fetch": "2026-12-09T15:11:59Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
    "added": [
-    "$1.863T",
-    "$74.223B"
+    "$1.824T",
+    "$85.858B"
    ],
    "removed": [
-    "$1.792T",
-    "$84.688B"
+    "$1.863T",
+    "$74.223B"
    ]
   },
   {
-   "id": "metamask",
-   "name": "MetaMask",
-   "url": "https://metamask.io/",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-09T15:11:59Z",
+   "id": "tokentax",
+   "name": "TokenTax",
+   "url": "https://tokentax.co/pricing",
+   "previous_fetch": "2026-12-07T11:52:21Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
+   "added": [
+    "$2,999"
+   ],
+   "removed": [
+    "$3,499"
+   ]
+  },
+  {
+   "id": "glassnode",
+   "name": "Glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "previous_fetch": "2026-11-25T11:31:48Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
    "added": [],
    "removed": [
-    "The Perps Trading Competition is back with double the prize pool. Compete for your share of up to $100K in mUSD."
+    "$34.30",
+    "30% off: $411.60 for the first year, renews at $588/year"
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-09T15:11:59Z",
+   "previous_fetch": "2026-12-09T15:11:59Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
    "added": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ],
-   "removed": [
     "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
     "Get free demo"
+   ],
+   "removed": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ]
   },
   {
-   "id": "dune",
-   "name": "Dune",
-   "url": "https://dune.com/pricing",
-   "previous_fetch": "2026-12-05T10:59:12Z",
-   "fetched_at": "2026-12-09T15:11:59Z",
-   "added": [
-    "How does the monthly credit limit work?"
-   ],
+   "id": "defillama",
+   "name": "DefiLlama",
+   "url": "https://defillama.com/subscription",
+   "previous_fetch": "2026-11-03T09:48:19Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
+   "added": [],
    "removed": [
-    "How does the monthly request limit work?"
+    "Includes all Pro & API tier features"
    ]
+  },
+  {
+   "id": "whalealert",
+   "name": "Whale Alert",
+   "url": "https://whale-alert.io/pricing",
+   "previous_fetch": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
+   "added": [
+    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets"
+   ],
+   "removed": []
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-08T13:30:48Z",
-   "fetched_at": "2026-12-09T15:11:59Z",
+   "previous_fetch": "2026-12-09T15:11:59Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
    "added": [
+    "$2.18M",
+    "$0.0021",
+    "$579.45K",
+    "$23.53M",
+    "$0.0235",
+    "$856.68K",
+    "$53.17M",
+    "$1.0014",
+    "$41.03M"
+   ],
+   "removed": [
     "$35.48M",
     "$0.0088",
     "$1.44M",
     "$53.01M",
     "$0.9983",
     "$27.65M"
-   ],
-   "removed": [
-    "$8.48M",
-    "$0.0085",
-    "$1.13M",
-    "$213.27K",
-    "$0.0₃2140",
-    "$264.82K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-08T13:30:48Z",
-   "fetched_at": "2026-12-09T15:11:59Z",
+   "previous_fetch": "2026-12-09T15:11:59Z",
+   "fetched_at": "2026-12-10T17:03:51Z",
    "added": [
-    "$1.863T",
-    "$74.223B"
+    "$1.824T",
+    "$85.858B"
    ],
    "removed": [
-    "$1.792T",
-    "$84.688B"
+    "$1.863T",
+    "$74.223B"
    ]
   }
  ],
@@ -125,12 +151,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpupv24rje', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
-  },
-  {
-   "id": "glassnode",
-   "url": "https://studio.glassnode.com/pricing",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp57aj9wny', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "arkham",
@@ -141,11 +162,6 @@
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
-  },
-  {
-   "id": "oneinch",
-   "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpnfjwutn3', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",

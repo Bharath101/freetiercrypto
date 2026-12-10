@@ -1,8 +1,8 @@
 {
  "id": "whalealert",
  "url": "https://whale-alert.io/pricing",
- "fetched_at": "2026-12-08T13:30:48Z",
- "sha256": "920ead769f05bf59d4c5ff3677b482b0171d9542eda504597abe4bf59ee62f0c",
+ "fetched_at": "2026-12-10T17:03:51Z",
+ "sha256": "0e573b45b50d742392cc70b4096b1a6ffcc1c7f44402e2420e9cef37772ce52e",
  "lines": [
   "Home | Whale Alert",
   "Alerts",
@@ -14,6 +14,7 @@
   "Create your own custom alerts -",
   "Free Trial",
   "Explore More Alerts",
+  "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
   "The Whale Alert dashboard is the only tool you need to stay up to date",
   "with important crypto transactions, live analytics and breaking news.",
   "Transactions",

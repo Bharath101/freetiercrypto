@@ -1,8 +1,8 @@
 {
  "id": "tokentax",
  "url": "https://tokentax.co/pricing",
- "fetched_at": "2026-12-07T11:52:21Z",
- "sha256": "6803d19a7d3319b4a6d5ab06eea24e99896f6fc1a47afccbbfa3e280999d592c",
+ "fetched_at": "2026-12-10T17:03:51Z",
+ "sha256": "acb3dc2a4ba8a1ea7cd045435c622a1d8830d76ca27df05c77b1bf3b335eb31e",
  "lines": [
   "$49",
   "/tax year",
@@ -13,7 +13,7 @@
   "Add 20,000 transactions",
   "$1,999",
   "Up to 20,000 transactions",
-  "$3,499",
+  "$2,999",
   "Up to 30,000 CEX transactions",
   "Custom transaction counts",
   "unsupported or cross-chain transactions."

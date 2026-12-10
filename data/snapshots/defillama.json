@@ -1,8 +1,8 @@
 {
  "id": "defillama",
  "url": "https://defillama.com/subscription",
- "fetched_at": "2026-11-03T09:48:19Z",
- "sha256": "74a05bef4661eb3858c79b8a89d8143df5eabf08a06480ad1d176816f689017c",
+ "fetched_at": "2026-12-10T17:03:51Z",
+ "sha256": "d403e25b2921f50d39ca526c518ee1d6065b80eba909e45cb9377ae88eccfe59",
  "lines": [
   "Monthly",
   "Yearly",
@@ -17,7 +17,6 @@
   "Includes all Pro tier features",
   "Increased rate limit: 1,000 requests / minute, 1M calls / month",
   "$0.60 per 1,000 calls beyond the 1M limit",
-  "Includes all Pro & API tier features",
   "$490/year",
   "Free public API endpoints",
   "Increased rate limits (1000 requests/minute)",
