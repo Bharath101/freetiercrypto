@@ -1,92 +1,112 @@
 {
- "checked_at": "2026-12-10T17:03:51Z",
+ "checked_at": "2026-12-11T18:28:50Z",
  "checked": 67,
- "unchanged": 46,
+ "unchanged": 48,
  "baselined": [],
  "changed": [
+  {
+   "id": "trendspider",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/pricing/",
+   "previous_fetch": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
+   "added": [
+    "Take a 10-day test drive for $1, or skip the trial to save even more.",
+    "Either way, get up to 62% off your first year and free options data"
+   ],
+   "removed": [
+    "Take a 10-day test drive for $1, or skip the trial to save even more. Either way, lock in up to",
+    "65% off your first year before prices go up. Plus, get free options data"
+   ]
+  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-09T15:11:59Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
+   "previous_fetch": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
    "added": [
+    "$1.788T",
+    "$66.28B"
+   ],
+   "removed": [
     "$1.824T",
     "$85.858B"
-   ],
-   "removed": [
-    "$1.863T",
-    "$74.223B"
    ]
   },
   {
-   "id": "tokentax",
-   "name": "TokenTax",
-   "url": "https://tokentax.co/pricing",
+   "id": "tangem",
+   "name": "Tangem",
+   "url": "https://tangem.com/en/pricing/",
    "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
    "added": [
-    "$2,999"
+    "Standard shipping is free for all orders above $94 or €94 (VAT excluded). Select your country above to see the shipping cost and estimated delivery date for your order."
    ],
    "removed": [
-    "$3,499"
+    "Standard shipping is free for all orders above $94 (VAT excluded) or €94 (VAT included). Select your country above to see the shipping cost and estimated delivery date for your order."
    ]
   },
   {
-   "id": "glassnode",
-   "name": "Glassnode",
-   "url": "https://studio.glassnode.com/pricing",
-   "previous_fetch": "2026-11-25T11:31:48Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
-   "added": [],
-   "removed": [
-    "$34.30",
-    "30% off: $411.60 for the first year, renews at $588/year"
-   ]
-  },
-  {
-   "id": "santiment",
-   "name": "Santiment (Sanbase)",
-   "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-09T15:11:59Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
+   "id": "arkham",
+   "name": "Arkham Intelligence",
+   "url": "https://info.arkm.com/",
+   "previous_fetch": "2026-10-27T08:07:35Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
    "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
-    "Get free demo"
+    "Alerts",
+    "Sign up for free",
+    "$1,900T+",
+    "$2,358.67",
+    "$81,632.60",
+    "$0.792",
+    "$3.35",
+    "Start free trial",
+    "Visualize real-time blockchain data and discover transaction flows, counterparties and de-anonymized crypto entities.",
+    "Custom notifications that inform you about blockchain transactions as they happen",
+    "Is Arkham free?",
+    "Can I get alerts on a wallet or entity?",
+    "Free",
+    "Create a free account"
    ],
    "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ]
-  },
-  {
-   "id": "defillama",
-   "name": "DefiLlama",
-   "url": "https://defillama.com/subscription",
-   "previous_fetch": "2026-11-03T09:48:19Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
-   "added": [],
-   "removed": [
-    "Includes all Pro & API tier features"
+    "TRANSLATE RAW BLOCKCHAIN TRANSACTIONS INTO CLEAR NETWORK MAPS.",
+    "ACCESS A SEARCHABLE DATABASE OF CRYPTO USERS AND FILTER THEIR TRANSACTIONS.",
+    "Customize alerts for on chain activity.",
+    "Set targeted alerts and view their history against pricing and other important signals."
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-08T13:30:48Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
+   "previous_fetch": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
    "added": [
-    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets"
+    "Bitcoin Price Slides Below $46,000 After Failing to Hold Rebound Above $51,000"
    ],
-   "removed": []
+   "removed": [
+    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets"
+   ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-09T15:11:59Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
+   "previous_fetch": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
    "added": [
+    "$20.78M",
+    "$0.0207",
+    "$1.67M",
+    "$3.29M",
+    "$0.0033",
+    "$885.24K",
+    "$23.95M",
+    "$0.0126",
+    "$1.72M"
+   ],
+   "removed": [
     "$2.18M",
     "$0.0021",
     "$579.45K",
@@ -96,29 +116,21 @@
     "$53.17M",
     "$1.0014",
     "$41.03M"
-   ],
-   "removed": [
-    "$35.48M",
-    "$0.0088",
-    "$1.44M",
-    "$53.01M",
-    "$0.9983",
-    "$27.65M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-09T15:11:59Z",
-   "fetched_at": "2026-12-10T17:03:51Z",
+   "previous_fetch": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-11T18:28:50Z",
    "added": [
-    "$1.824T",
-    "$85.858B"
+    "$1.788T",
+    "$66.28B"
    ],
    "removed": [
-    "$1.863T",
-    "$74.223B"
+    "$1.824T",
+    "$85.858B"
    ]
   }
  ],
@@ -151,12 +163,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp57aj9wny', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
-  },
-  {
-   "id": "arkham",
-   "url": "https://info.arkm.com/",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://arkm.com/"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpm11mqjad', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",
@@ -181,7 +188,7 @@
   {
    "id": "axiom",
    "url": "https://docs.axiom.trade/getting-started/fees/axiom-fees",
-   "error": "fetch_http: only 0 pricing lines"
+   "error": "fetch_http: HTTPError: 404 Client Error: Not Found for url: https://docs.axiom.trade/getting-started/fees/axiom-fees"
   },
   {
    "id": "photon",
