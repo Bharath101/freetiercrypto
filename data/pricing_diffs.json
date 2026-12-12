@@ -1,101 +1,88 @@
 {
- "checked_at": "2026-12-11T18:28:50Z",
+ "checked_at": "2026-12-12T17:06:29Z",
  "checked": 67,
- "unchanged": 48,
+ "unchanged": 49,
  "baselined": [],
  "changed": [
   {
    "id": "trendspider",
    "name": "TrendSpider",
    "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-08T13:30:48Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
+   "previous_fetch": "2026-12-11T18:28:50Z",
+   "fetched_at": "2026-12-12T17:06:29Z",
    "added": [
-    "Take a 10-day test drive for $1, or skip the trial to save even more.",
-    "Either way, get up to 62% off your first year and free options data"
+    "Up to 62% off your first year + options data free",
+    "(worth $114/yr). Both disappear Sunday at 11:59 PM ET.",
+    "Lock in the deal for $1 with a 10-day trial, or skip the trial for an extra 8% off."
    ],
    "removed": [
-    "Take a 10-day test drive for $1, or skip the trial to save even more. Either way, lock in up to",
-    "65% off your first year before prices go up. Plus, get free options data"
+    "Take a 10-day test drive for $1, or skip the trial to save even more.",
+    "Either way, get up to 62% off your first year and free options data",
+    "($114/yr value)."
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-10T17:03:51Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
+   "previous_fetch": "2026-12-11T18:28:50Z",
+   "fetched_at": "2026-12-12T17:06:29Z",
    "added": [
+    "$1.827T",
+    "$46.715B"
+   ],
+   "removed": [
     "$1.788T",
     "$66.28B"
-   ],
-   "removed": [
-    "$1.824T",
-    "$85.858B"
    ]
   },
   {
-   "id": "tangem",
-   "name": "Tangem",
-   "url": "https://tangem.com/en/pricing/",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
+   "id": "cointracker",
+   "name": "CoinTracker",
+   "url": "https://www.cointracker.io/pricing",
+   "previous_fetch": "2026-11-14T09:11:55Z",
+   "fetched_at": "2026-12-12T17:06:29Z",
    "added": [
-    "Standard shipping is free for all orders above $94 or €94 (VAT excluded). Select your country above to see the shipping cost and estimated delivery date for your order."
+    "— Your plan covers the transactions in the tax year you're filing. Trades from earlier years don't count against it.",
+    "— Card and referral rebates don't count toward your limit on any paid plan.",
+    "— On Base, staking rewards don't count until they reach $25 in proceeds each year. Prime and above exclude all staking and interest.",
+    "— We match both sides of every transfer and label each transaction, so you aren't sorting a list by hand.",
+    "— Set FIFO, HIFO or LIFO separately for each wallet and each tax year.",
+    "— Every wallet, exchange and chain in one place, free, whether or not you file with us."
    ],
    "removed": [
-    "Standard shipping is free for all orders above $94 (VAT excluded) or €94 (VAT included). Select your country above to see the shipping cost and estimated delivery date for your order."
-   ]
-  },
-  {
-   "id": "arkham",
-   "name": "Arkham Intelligence",
-   "url": "https://info.arkm.com/",
-   "previous_fetch": "2026-10-27T08:07:35Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
-   "added": [
-    "Alerts",
-    "Sign up for free",
-    "$1,900T+",
-    "$2,358.67",
-    "$81,632.60",
-    "$0.792",
-    "$3.35",
-    "Start free trial",
-    "Visualize real-time blockchain data and discover transaction flows, counterparties and de-anonymized crypto entities.",
-    "Custom notifications that inform you about blockchain transactions as they happen",
-    "Is Arkham free?",
-    "Can I get alerts on a wallet or entity?",
-    "Free",
-    "Create a free account"
-   ],
-   "removed": [
-    "TRANSLATE RAW BLOCKCHAIN TRANSACTIONS INTO CLEAR NETWORK MAPS.",
-    "ACCESS A SEARCHABLE DATABASE OF CRYPTO USERS AND FILTER THEIR TRANSACTIONS.",
-    "Customize alerts for on chain activity.",
-    "Set targeted alerts and view their history against pricing and other important signals."
+    "How many transactions will you have this year?"
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-10T17:03:51Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
-   "added": [
-    "Bitcoin Price Slides Below $46,000 After Failing to Hold Rebound Above $51,000"
-   ],
+   "previous_fetch": "2026-12-11T18:28:50Z",
+   "fetched_at": "2026-12-12T17:06:29Z",
+   "added": [],
    "removed": [
-    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets"
+    "Bitcoin Price Slides Below $46,000 After Failing to Hold Rebound Above $51,000"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-10T17:03:51Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
+   "previous_fetch": "2026-12-11T18:28:50Z",
+   "fetched_at": "2026-12-12T17:06:29Z",
    "added": [
+    "$10.95M",
+    "$0.0110",
+    "$3.09M",
+    "$14.81M",
+    "$0.0148",
+    "$1.50M",
+    "$4.48M",
+    "$0.0044",
+    "$2.23M"
+   ],
+   "removed": [
     "$20.78M",
     "$0.0207",
     "$1.67M",
@@ -105,32 +92,21 @@
     "$23.95M",
     "$0.0126",
     "$1.72M"
-   ],
-   "removed": [
-    "$2.18M",
-    "$0.0021",
-    "$579.45K",
-    "$23.53M",
-    "$0.0235",
-    "$856.68K",
-    "$53.17M",
-    "$1.0014",
-    "$41.03M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-10T17:03:51Z",
-   "fetched_at": "2026-12-11T18:28:50Z",
+   "previous_fetch": "2026-12-11T18:28:50Z",
+   "fetched_at": "2026-12-12T17:06:29Z",
    "added": [
-    "$1.788T",
-    "$66.28B"
+    "$1.827T",
+    "$46.715B"
    ],
    "removed": [
-    "$1.824T",
-    "$85.858B"
+    "$1.788T",
+    "$66.28B"
    ]
   }
  ],
@@ -163,7 +139,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpm11mqjad', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmph7uihuql', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",
