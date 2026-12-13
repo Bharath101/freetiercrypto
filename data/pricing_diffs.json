@@ -1,77 +1,59 @@
 {
- "checked_at": "2026-12-12T17:06:29Z",
+ "checked_at": "2026-12-13T16:21:15Z",
  "checked": 67,
- "unchanged": 49,
+ "unchanged": 48,
  "baselined": [],
  "changed": [
   {
    "id": "trendspider",
    "name": "TrendSpider",
    "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-11T18:28:50Z",
-   "fetched_at": "2026-12-12T17:06:29Z",
+   "previous_fetch": "2026-12-12T17:06:29Z",
+   "fetched_at": "2026-12-13T16:21:15Z",
    "added": [
+    "$1 trial",
+    "or skip the trial and save an extra 8% when you prepay. Either way, save up",
+    "to 62% and get free non-pro options data (worth $114/yr)."
+   ],
+   "removed": [
     "Up to 62% off your first year + options data free",
     "(worth $114/yr). Both disappear Sunday at 11:59 PM ET.",
     "Lock in the deal for $1 with a 10-day trial, or skip the trial for an extra 8% off."
-   ],
-   "removed": [
-    "Take a 10-day test drive for $1, or skip the trial to save even more.",
-    "Either way, get up to 62% off your first year and free options data",
-    "($114/yr value)."
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-11T18:28:50Z",
-   "fetched_at": "2026-12-12T17:06:29Z",
+   "previous_fetch": "2026-12-12T17:06:29Z",
+   "fetched_at": "2026-12-13T16:21:15Z",
    "added": [
+    "$1.797T",
+    "$38.934B"
+   ],
+   "removed": [
     "$1.827T",
     "$46.715B"
-   ],
-   "removed": [
-    "$1.788T",
-    "$66.28B"
-   ]
-  },
-  {
-   "id": "cointracker",
-   "name": "CoinTracker",
-   "url": "https://www.cointracker.io/pricing",
-   "previous_fetch": "2026-11-14T09:11:55Z",
-   "fetched_at": "2026-12-12T17:06:29Z",
-   "added": [
-    "— Your plan covers the transactions in the tax year you're filing. Trades from earlier years don't count against it.",
-    "— Card and referral rebates don't count toward your limit on any paid plan.",
-    "— On Base, staking rewards don't count until they reach $25 in proceeds each year. Prime and above exclude all staking and interest.",
-    "— We match both sides of every transfer and label each transaction, so you aren't sorting a list by hand.",
-    "— Set FIFO, HIFO or LIFO separately for each wallet and each tax year.",
-    "— Every wallet, exchange and chain in one place, free, whether or not you file with us."
-   ],
-   "removed": [
-    "How many transactions will you have this year?"
-   ]
-  },
-  {
-   "id": "whalealert",
-   "name": "Whale Alert",
-   "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-11T18:28:50Z",
-   "fetched_at": "2026-12-12T17:06:29Z",
-   "added": [],
-   "removed": [
-    "Bitcoin Price Slides Below $46,000 After Failing to Hold Rebound Above $51,000"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-11T18:28:50Z",
-   "fetched_at": "2026-12-12T17:06:29Z",
+   "previous_fetch": "2026-12-12T17:06:29Z",
+   "fetched_at": "2026-12-13T16:21:15Z",
    "added": [
+    "$6.07M",
+    "$0.0060",
+    "$2.21M",
+    "$45.00K",
+    "$0.0₃8183",
+    "$86.21K",
+    "$20.55M",
+    "$0.0205",
+    "$1.01M"
+   ],
+   "removed": [
     "$10.95M",
     "$0.0110",
     "$3.09M",
@@ -81,32 +63,21 @@
     "$4.48M",
     "$0.0044",
     "$2.23M"
-   ],
-   "removed": [
-    "$20.78M",
-    "$0.0207",
-    "$1.67M",
-    "$3.29M",
-    "$0.0033",
-    "$885.24K",
-    "$23.95M",
-    "$0.0126",
-    "$1.72M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-11T18:28:50Z",
-   "fetched_at": "2026-12-12T17:06:29Z",
+   "previous_fetch": "2026-12-12T17:06:29Z",
+   "fetched_at": "2026-12-13T16:21:15Z",
    "added": [
-    "$1.827T",
-    "$46.715B"
+    "$1.797T",
+    "$38.934B"
    ],
    "removed": [
-    "$1.788T",
-    "$66.28B"
+    "$1.827T",
+    "$46.715B"
    ]
   }
  ],
@@ -139,12 +110,27 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmph7uihuql', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp96wwtdrb', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
+  },
+  {
+   "id": "bubblemaps",
+   "url": "https://pro.bubblemaps.io/api/plans",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
+   "id": "oneinch",
+   "url": "https://business.1inch.com/portal/pricing",
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmphym_2c0k', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
