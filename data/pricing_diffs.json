@@ -1,48 +1,119 @@
 {
- "checked_at": "2026-12-13T16:21:15Z",
+ "checked_at": "2026-12-14T17:47:38Z",
  "checked": 67,
- "unchanged": 48,
+ "unchanged": 44,
  "baselined": [],
  "changed": [
-  {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-12T17:06:29Z",
-   "fetched_at": "2026-12-13T16:21:15Z",
-   "added": [
-    "$1 trial",
-    "or skip the trial and save an extra 8% when you prepay. Either way, save up",
-    "to 62% and get free non-pro options data (worth $114/yr)."
-   ],
-   "removed": [
-    "Up to 62% off your first year + options data free",
-    "(worth $114/yr). Both disappear Sunday at 11:59 PM ET.",
-    "Lock in the deal for $1 with a 10-day trial, or skip the trial for an extra 8% off."
-   ]
-  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-12T17:06:29Z",
-   "fetched_at": "2026-12-13T16:21:15Z",
+   "previous_fetch": "2026-12-13T16:21:15Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
    "added": [
-    "$1.797T",
-    "$38.934B"
+    "$1.801T",
+    "$49.3B",
+    "rate limit/min"
    ],
    "removed": [
-    "$1.827T",
-    "$46.715B"
+    "$1.797T",
+    "$38.934B",
+    "300 rate limit/min",
+    "500 rate limit/min",
+    "1,000 rate limit/min"
+   ]
+  },
+  {
+   "id": "gunbot",
+   "name": "Gunbot",
+   "url": "https://www.gunbot.com/",
+   "previous_fetch": "2026-11-27T11:07:27Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
+   "added": [
+    "Choose supported grid, scalping, or limit-order approaches and configure them for your setup."
+   ],
+   "removed": [
+    "Choose supported grid, scalping, or limit - order approaches and configure them for your setup."
+   ]
+  },
+  {
+   "id": "haasonline",
+   "name": "HaasOnline",
+   "url": "https://haasonline.com/pricing/",
+   "previous_fetch": "2026-12-07T11:52:21Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
+   "added": [
+    "Draw the Line, Take the Trade: Price Alerts That Open a Smart Trade"
+   ],
+   "removed": [
+    "Price Alerts on Your Charts: Get Notified When Price Hits Your Line"
+   ]
+  },
+  {
+   "id": "cointracker",
+   "name": "CoinTracker",
+   "url": "https://www.cointracker.io/pricing",
+   "previous_fetch": "2026-12-12T17:06:29Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
+   "added": [
+    "How many transactions will you have this year?"
+   ],
+   "removed": [
+    "— Your plan covers the transactions in the tax year you're filing. Trades from earlier years don't count against it.",
+    "— Card and referral rebates don't count toward your limit on any paid plan.",
+    "— On Base, staking rewards don't count until they reach $25 in proceeds each year. Prime and above exclude all staking and interest.",
+    "— We match both sides of every transfer and label each transaction, so you aren't sorting a list by hand.",
+    "— Set FIFO, HIFO or LIFO separately for each wallet and each tax year.",
+    "— Every wallet, exchange and chain in one place, free, whether or not you file with us."
+   ]
+  },
+  {
+   "id": "ledger",
+   "name": "Ledger",
+   "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
+   "added": [
+    "$143",
+    "$174",
+    "$399",
+    "$79",
+    "$62"
+   ],
+   "removed": []
+  },
+  {
+   "id": "santiment",
+   "name": "Santiment (Sanbase)",
+   "url": "https://app.santiment.net/pricing",
+   "previous_fetch": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
+   "added": [],
+   "removed": [
+    "Free",
+    "$0",
+    "Free forever",
+    "Up to 3 simultaneous alerts"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-12T17:06:29Z",
-   "fetched_at": "2026-12-13T16:21:15Z",
+   "previous_fetch": "2026-12-13T16:21:15Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
    "added": [
+    "$1.48M",
+    "$0.0014",
+    "$884.10K",
+    "$26.29M",
+    "$0.0263",
+    "$870.08K",
+    "$435.82K",
+    "$0.0₃4358",
+    "$1.07M"
+   ],
+   "removed": [
     "$6.07M",
     "$0.0060",
     "$2.21M",
@@ -52,36 +123,34 @@
     "$20.55M",
     "$0.0205",
     "$1.01M"
-   ],
-   "removed": [
-    "$10.95M",
-    "$0.0110",
-    "$3.09M",
-    "$14.81M",
-    "$0.0148",
-    "$1.50M",
-    "$4.48M",
-    "$0.0044",
-    "$2.23M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-12T17:06:29Z",
-   "fetched_at": "2026-12-13T16:21:15Z",
+   "previous_fetch": "2026-12-13T16:21:15Z",
+   "fetched_at": "2026-12-14T17:47:38Z",
    "added": [
-    "$1.797T",
-    "$38.934B"
+    "$1.801T",
+    "$49.3B",
+    "rate limit/min"
    ],
    "removed": [
-    "$1.827T",
-    "$46.715B"
+    "$1.797T",
+    "$38.934B",
+    "300 rate limit/min",
+    "500 rate limit/min",
+    "1,000 rate limit/min"
    ]
   }
  ],
  "failed": [
+  {
+   "id": "trendspider",
+   "url": "https://trendspider.com/pricing/",
+   "error": "fetch_chrome: bot challenge page"
+  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -98,6 +167,11 @@
    "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://tradesanta.com/en/pricing"
   },
   {
+   "id": "koinx",
+   "url": "https://www.koinx.com/pricing",
+   "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://www.koinx.com/pricing"
+  },
+  {
    "id": "trezor",
    "url": "https://trezor.io/trezor-safe-3",
    "error": "fetch_http: only 1 pricing lines"
@@ -110,7 +184,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp96wwtdrb', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp2dya3f8g', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -123,19 +197,9 @@
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
   },
   {
-   "id": "bubblemaps",
-   "url": "https://pro.bubblemaps.io/api/plans",
-   "error": "fetch_http: only 0 pricing lines"
-  },
-  {
-   "id": "oneinch",
-   "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmphym_2c0k', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
-  },
-  {
    "id": "rango",
    "url": "https://docs.rango.exchange/",
-   "error": "fetch_http: only 1 pricing lines"
+   "error": "fetch_http: only 0 pricing lines"
   },
   {
    "id": "zapper",
