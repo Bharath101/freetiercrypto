@@ -1,20 +1,23 @@
 {
  "id": "tokenterminal",
  "url": "https://tokenterminal.com/pricing",
- "fetched_at": "2026-10-27T08:07:35Z",
- "sha256": "1d4a30849ee41d0bf98bf95a4864bf3d8b588acc8a6af075f679d578c4327aa5",
+ "fetched_at": "2026-12-15T21:56:44Z",
+ "sha256": "954d79c24290355641b9a49f4d55c11d60cf9c4ff3210df3024a9fb9a2abd79f",
  "lines": [
   "Choose your plan",
+  "Core onchain data and MCP access are free. Paid plans add higher limits, downloads and integrations.",
   "Monthly",
   "Annual",
   "Free",
   "$0",
+  "Access to MCP (weekly limit)",
   "Sign up for Free",
   "$350",
   "Unlimited custom dashboards",
   "Start 7 day trial",
   "250,000 requests/day",
   "Need a custom plan or not sure which one is right for you?",
+  "Weekly limit",
   "Unlimited",
   "settings page. You will be charged monthly for each user you add to your team."
  ]
