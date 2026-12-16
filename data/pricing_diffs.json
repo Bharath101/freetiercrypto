@@ -1,115 +1,90 @@
 {
- "checked_at": "2026-12-15T21:56:44Z",
+ "checked_at": "2026-12-16T13:38:00Z",
  "checked": 67,
- "unchanged": 44,
+ "unchanged": 46,
  "baselined": [],
  "changed": [
   {
    "id": "trendspider",
    "name": "TrendSpider",
    "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-13T16:21:15Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
+   "previous_fetch": "2026-12-15T21:56:44Z",
+   "fetched_at": "2026-12-16T13:38:00Z",
    "added": [
-    "Start 14-Day Trial",
-    "Explore Plan Options"
+    "which plan",
+    "$100 in account credit",
+    "free 7-day trial",
+    "3 months of SignalStack Premium free",
+    "(worth $291).",
+    "FREE",
+    "Select this plan",
+    "Trial and renewal:"
    ],
    "removed": [
-    "$1 trial",
-    "or skip the trial and save an extra 8% when you prepay. Either way, save up",
-    "to 62% and get free non-pro options data (worth $114/yr).",
-    "Try (10 Days for $1)",
-    "Trial and renewal terms:"
+    "Start 14-Day Trial",
+    "Explore Plan Options"
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-14T17:47:38Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
+   "previous_fetch": "2026-12-15T21:56:44Z",
+   "fetched_at": "2026-12-16T13:38:00Z",
    "added": [
+    "$1.717T",
+    "$71.651B"
+   ],
+   "removed": [
     "$1.755T",
     "$85.813B"
-   ],
-   "removed": [
-    "$1.801T",
-    "$49.3B"
-   ]
-  },
-  {
-   "id": "cryptohopper",
-   "name": "Cryptohopper",
-   "url": "https://www.cryptohopper.com/pricing",
-   "previous_fetch": "2026-12-05T10:59:12Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
-   "added": [
-    "Happy Holidays: 30% off your first payment on every plan with code HOLIDAYS26. Ends January 6."
-   ],
-   "removed": []
-  },
-  {
-   "id": "tangem",
-   "name": "Tangem",
-   "url": "https://tangem.com/en/pricing/",
-   "previous_fetch": "2026-12-11T18:28:50Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
-   "added": [
-    "$59.90",
-    "$140.00",
-    "Free standard shipping for all orders above $94.00 (VAT excl)."
-   ],
-   "removed": [
-    "$54.90",
-    "$160.00",
-    "Free standard shipping for all orders above $100.00 (VAT excl)."
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-14T17:47:38Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
+   "previous_fetch": "2026-12-15T21:56:44Z",
+   "fetched_at": "2026-12-16T13:38:00Z",
    "added": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ],
-   "removed": [
     "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
     "Get free demo"
-   ]
-  },
-  {
-   "id": "tokenterminal",
-   "name": "Token Terminal",
-   "url": "https://tokenterminal.com/pricing",
-   "previous_fetch": "2026-10-27T08:07:35Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
-   "added": [
-    "Core onchain data and MCP access are free. Paid plans add higher limits, downloads and integrations.",
-    "Access to MCP (weekly limit)",
-    "Weekly limit"
    ],
-   "removed": []
+   "removed": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
+   ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-12T17:06:29Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
+   "previous_fetch": "2026-12-15T21:56:44Z",
+   "fetched_at": "2026-12-16T13:38:00Z",
    "added": [
-    "Crypto hack losses hit record $9.6 billion in 2026, led by Binance heist"
+    "Bitcoin weakens near $40,000 as traders watch catalysts for a rebound"
    ],
-   "removed": []
+   "removed": [
+    "Crypto hack losses hit record $9.6 billion in 2026, led by Binance heist"
+   ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-14T17:47:38Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
+   "previous_fetch": "2026-12-15T21:56:44Z",
+   "fetched_at": "2026-12-16T13:38:00Z",
    "added": [
+    "$18.83M",
+    "$0.0188",
+    "$2.24M",
+    "$1.74M",
+    "$0.0017",
+    "$818.89K",
+    "$919.41K",
+    "$0.1894",
+    "$914.72K"
+   ],
+   "removed": [
     "$9.95M",
     "$0.0100",
     "$1.23M",
@@ -119,33 +94,22 @@
     "$12.59M",
     "$0.0126",
     "$1.77M"
-   ],
-   "removed": [
-    "$1.48M",
-    "$0.0014",
-    "$884.10K",
-    "$26.29M",
-    "$0.0263",
-    "$870.08K",
-    "$435.82K",
-    "$0.0₃4358",
-    "$1.07M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-14T17:47:38Z",
-   "fetched_at": "2026-12-15T21:56:44Z",
+   "previous_fetch": "2026-12-15T21:56:44Z",
+   "fetched_at": "2026-12-16T13:38:00Z",
    "added": [
+    "$1.717T",
+    "$71.651B"
+   ],
+   "removed": [
     "$1.755T",
     "$85.813B",
     "Go Ad-free"
-   ],
-   "removed": [
-    "$1.801T",
-    "$49.3B"
    ]
   }
  ],
@@ -183,7 +147,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzjv2d4ja', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzphep0kw', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",
@@ -194,6 +158,11 @@
    "id": "bubblemaps",
    "url": "https://pro.bubblemaps.io/api/plans",
    "error": "fetch_http: only 0 pricing lines"
+  },
+  {
+   "id": "oneinch",
+   "url": "https://business.1inch.com/portal/pricing",
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp4fixa4i8', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
