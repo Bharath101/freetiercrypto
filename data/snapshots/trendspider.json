@@ -1,8 +1,8 @@
 {
  "id": "trendspider",
  "url": "https://trendspider.com/pricing/",
- "fetched_at": "2026-12-16T13:38:00Z",
- "sha256": "d9ca88133cfa80cc5a23eef8a17b29effbc8ba982c2d501c99f2877dd18cce54",
+ "fetched_at": "2026-12-17T08:41:08Z",
+ "sha256": "54282a1fcaffee7fbb2e15e22ab0d00162ddf95ca688e78d9fc5ad3c700262e9",
  "lines": [
   "Deploy Alerts & Bots",
   "Automate market monitoring, entries, exits, and execution with cloud-based alerts and no-code bots.",
@@ -21,6 +21,7 @@
   "free 7-day trial",
   "3 months of SignalStack Premium free",
   "(worth $291).",
+  "Start a Free Trial",
   "FREE",
   "/mo paid yearly",
   "paid yearly",

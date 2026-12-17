@@ -1,79 +1,95 @@
 {
- "checked_at": "2026-12-16T13:38:00Z",
+ "checked_at": "2026-12-17T08:41:08Z",
  "checked": 67,
- "unchanged": 46,
+ "unchanged": 47,
  "baselined": [],
  "changed": [
   {
    "id": "trendspider",
    "name": "TrendSpider",
    "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-16T13:38:00Z",
+   "previous_fetch": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
    "added": [
-    "which plan",
-    "$100 in account credit",
-    "free 7-day trial",
-    "3 months of SignalStack Premium free",
-    "(worth $291).",
-    "FREE",
-    "Select this plan",
-    "Trial and renewal:"
+    "Start a Free Trial"
    ],
-   "removed": [
-    "Start 14-Day Trial",
-    "Explore Plan Options"
-   ]
+   "removed": []
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-16T13:38:00Z",
+   "previous_fetch": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
    "added": [
-    "$1.717T",
-    "$71.651B"
+    "$1.75T",
+    "$72.908B"
    ],
    "removed": [
-    "$1.755T",
-    "$85.813B"
+    "$1.717T",
+    "$71.651B"
    ]
   },
   {
-   "id": "santiment",
-   "name": "Santiment (Sanbase)",
-   "url": "https://app.santiment.net/pricing",
+   "id": "cryptohopper",
+   "name": "Cryptohopper",
+   "url": "https://www.cryptohopper.com/pricing",
    "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
    "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
-    "Get free demo"
+    "Start free 3-day trial",
+    "Monthly Plans",
+    "Explorer $29/mo, Adventurer $69/mo, Hero $129/mo",
+    "Annual Billing",
+    "Explorer $24.16/mo, Adventurer $57.50/mo, Hero $107.50/mo",
+    "Free Trial",
+    "3-day full access, no credit card, cancel anytime",
+    "No monthly trading volume caps; non-custodial funds"
    ],
-   "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ]
+   "removed": []
+  },
+  {
+   "id": "coinstats",
+   "name": "CoinStats",
+   "url": "https://coinstats.app/pricing/",
+   "previous_fetch": "2026-11-05T09:41:23Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
+   "added": [
+    ". $50K in prizes."
+   ],
+   "removed": []
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-16T13:38:00Z",
+   "previous_fetch": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
    "added": [
-    "Bitcoin weakens near $40,000 as traders watch catalysts for a rebound"
+    "Bitcoin rebounds above $45K despite ETF outflows topping $1 billion and traders eyeing $40K"
    ],
    "removed": [
-    "Crypto hack losses hit record $9.6 billion in 2026, led by Binance heist"
+    "Bitcoin weakens near $40,000 as traders watch catalysts for a rebound"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-16T13:38:00Z",
+   "previous_fetch": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
    "added": [
+    "$12.98M",
+    "$0.0130",
+    "$4.09M",
+    "$9.99M",
+    "$0.0099",
+    "$1.37M",
+    "$151.68K",
+    "$0.0₃1516",
+    "$674.49K"
+   ],
+   "removed": [
     "$18.83M",
     "$0.0188",
     "$2.24M",
@@ -83,33 +99,21 @@
     "$919.41K",
     "$0.1894",
     "$914.72K"
-   ],
-   "removed": [
-    "$9.95M",
-    "$0.0100",
-    "$1.23M",
-    "$10.23M",
-    "$0.0102",
-    "$1.65M",
-    "$12.59M",
-    "$0.0126",
-    "$1.77M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-16T13:38:00Z",
+   "previous_fetch": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-17T08:41:08Z",
    "added": [
-    "$1.717T",
-    "$71.651B"
+    "$1.75T",
+    "$72.908B"
    ],
    "removed": [
-    "$1.755T",
-    "$85.813B",
-    "Go Ad-free"
+    "$1.717T",
+    "$71.651B"
    ]
   }
  ],
@@ -147,22 +151,12 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzphep0kw', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpokng5ia6', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
-  },
-  {
-   "id": "bubblemaps",
-   "url": "https://pro.bubblemaps.io/api/plans",
-   "error": "fetch_http: only 0 pricing lines"
-  },
-  {
-   "id": "oneinch",
-   "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp4fixa4i8', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
