@@ -1,84 +1,92 @@
 {
- "checked_at": "2026-12-17T08:41:08Z",
+ "checked_at": "2026-12-18T08:35:13Z",
  "checked": 67,
  "unchanged": 47,
  "baselined": [],
  "changed": [
   {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-16T13:38:00Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
-   "added": [
-    "Start a Free Trial"
-   ],
-   "removed": []
-  },
-  {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-16T13:38:00Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
+   "previous_fetch": "2026-12-17T08:41:08Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
    "added": [
-    "$1.75T",
-    "$72.908B"
+    "$1.749T",
+    "$73.47B"
    ],
    "removed": [
-    "$1.717T",
-    "$71.651B"
+    "$1.75T",
+    "$72.908B"
    ]
   },
   {
-   "id": "cryptohopper",
-   "name": "Cryptohopper",
-   "url": "https://www.cryptohopper.com/pricing",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
+   "id": "coinmarketcap",
+   "name": "CoinMarketCap (API)",
+   "url": "https://coinmarketcap.com/api/pricing/",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
    "added": [
-    "Start free 3-day trial",
-    "Monthly Plans",
-    "Explorer $29/mo, Adventurer $69/mo, Hero $129/mo",
-    "Annual Billing",
-    "Explorer $24.16/mo, Adventurer $57.50/mo, Hero $107.50/mo",
-    "Free Trial",
-    "3-day full access, no credit card, cancel anytime",
-    "No monthly trading volume caps; non-custodial funds"
+    "$0.0009 per credit",
+    "$0.0008 per credit",
+    "$0.0007 per credit",
+    "$0.0006 per credit"
    ],
    "removed": []
   },
   {
-   "id": "coinstats",
-   "name": "CoinStats",
-   "url": "https://coinstats.app/pricing/",
-   "previous_fetch": "2026-11-05T09:41:23Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
-   "added": [
-    ". $50K in prizes."
-   ],
+   "id": "summ",
+   "name": "Summ (formerly Crypto Tax Calculator)",
+   "url": "https://summ.com/pricing",
+   "previous_fetch": "2026-12-04T03:24:59Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
+   "added": [],
    "removed": []
+  },
+  {
+   "id": "santiment",
+   "name": "Santiment (Sanbase)",
+   "url": "https://app.santiment.net/pricing",
+   "previous_fetch": "2026-12-16T13:38:00Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
+   "added": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
+   ],
+   "removed": [
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
+   ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-16T13:38:00Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
+   "previous_fetch": "2026-12-17T08:41:08Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
    "added": [
-    "Bitcoin rebounds above $45K despite ETF outflows topping $1 billion and traders eyeing $40K"
+    "Crypto theft hits record $10B in 2026 as North Korean hackers drive losses: Chainalysis"
    ],
    "removed": [
-    "Bitcoin weakens near $40,000 as traders watch catalysts for a rebound"
+    "Bitcoin rebounds above $45K despite ETF outflows topping $1 billion and traders eyeing $40K"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-16T13:38:00Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
+   "previous_fetch": "2026-12-17T08:41:08Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
    "added": [
+    "$4.29M",
+    "$0.0043",
+    "$1.24M",
+    "$8.41M",
+    "$0.0084",
+    "$1.44M",
+    "$118.51K",
+    "$0.0₃1185",
+    "$408.24K"
+   ],
+   "removed": [
     "$12.98M",
     "$0.0130",
     "$4.09M",
@@ -88,32 +96,21 @@
     "$151.68K",
     "$0.0₃1516",
     "$674.49K"
-   ],
-   "removed": [
-    "$18.83M",
-    "$0.0188",
-    "$2.24M",
-    "$1.74M",
-    "$0.0017",
-    "$818.89K",
-    "$919.41K",
-    "$0.1894",
-    "$914.72K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-16T13:38:00Z",
-   "fetched_at": "2026-12-17T08:41:08Z",
+   "previous_fetch": "2026-12-17T08:41:08Z",
+   "fetched_at": "2026-12-18T08:35:13Z",
    "added": [
-    "$1.75T",
-    "$72.908B"
+    "$1.749T",
+    "$73.47B"
    ],
    "removed": [
-    "$1.717T",
-    "$71.651B"
+    "$1.75T",
+    "$72.908B"
    ]
   }
  ],
@@ -151,7 +148,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpokng5ia6', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpz7ds_ssh', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",

@@ -1,10 +1,9 @@
 {
  "id": "summ",
  "url": "https://summ.com/pricing",
- "fetched_at": "2026-12-04T03:24:59Z",
- "sha256": "51b9952232c336beb0fa629151b698e4f85670f0f10a3b0277d4f46f72c5bb7d",
+ "fetched_at": "2026-12-18T08:35:13Z",
+ "sha256": "a69cc45e7a57ebcf5f824de11c1ead29d5e24d4484b086d245131b7eda6b851d",
  "lines": [
-  "Get started for free",
   "$49",
   "Annual subscription.",
   "Start for free",
@@ -15,6 +14,7 @@
   "Plan inclusions",
   "Unlimited holdings & integrations",
   "Unlimited tax reports for all tax years",
+  "Get started for free",
   "No credit card required Â· Read-only access",
   "Handling over 500,000 transactions?",
   "How many transactions do you have in total?",
