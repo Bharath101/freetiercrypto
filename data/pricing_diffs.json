@@ -1,81 +1,103 @@
 {
- "checked_at": "2026-12-18T08:35:13Z",
+ "checked_at": "2026-12-19T08:15:45Z",
  "checked": 67,
- "unchanged": 47,
+ "unchanged": 41,
  "baselined": [],
  "changed": [
+  {
+   "id": "gocharting",
+   "name": "GoCharting",
+   "url": "https://gocharting.com/pricing",
+   "previous_fetch": "2026-11-24T12:45:27Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
+   "added": [],
+   "removed": [
+    "50% off annual plans"
+   ]
+  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-17T08:41:08Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
+   "previous_fetch": "2026-12-18T08:35:13Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
    "added": [
-    "$1.749T",
-    "$73.47B"
+    "$1.826T",
+    "$71.427B"
    ],
    "removed": [
-    "$1.75T",
-    "$72.908B"
+    "$1.749T",
+    "$73.47B"
    ]
-  },
-  {
-   "id": "coinmarketcap",
-   "name": "CoinMarketCap (API)",
-   "url": "https://coinmarketcap.com/api/pricing/",
-   "previous_fetch": "2026-12-01T19:40:32Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
-   "added": [
-    "$0.0009 per credit",
-    "$0.0008 per credit",
-    "$0.0007 per credit",
-    "$0.0006 per credit"
-   ],
-   "removed": []
-  },
-  {
-   "id": "summ",
-   "name": "Summ (formerly Crypto Tax Calculator)",
-   "url": "https://summ.com/pricing",
-   "previous_fetch": "2026-12-04T03:24:59Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
-   "added": [],
-   "removed": []
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-16T13:38:00Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
+   "previous_fetch": "2026-12-18T08:35:13Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
    "added": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ],
-   "removed": [
     "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
     "Get free demo"
+   ],
+   "removed": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ]
+  },
+  {
+   "id": "dune",
+   "name": "Dune",
+   "url": "https://dune.com/pricing",
+   "previous_fetch": "2026-12-09T15:11:59Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
+   "added": [
+    "Upgrade plan"
+   ],
+   "removed": []
+  },
+  {
+   "id": "defillama",
+   "name": "DefiLlama",
+   "url": "https://defillama.com/subscription",
+   "previous_fetch": "2026-12-10T17:03:51Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
+   "added": [
+    "alerts",
+    "Alerts to Telegram, email and Slack"
+   ],
+   "removed": []
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-17T08:41:08Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
+   "previous_fetch": "2026-12-18T08:35:13Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
    "added": [
-    "Crypto theft hits record $10B in 2026 as North Korean hackers drive losses: Chainalysis"
+    "US spot crypto ETFs post $842.6M weekly outflows as Bitcoin funds lead redemptions"
    ],
    "removed": [
-    "Bitcoin rebounds above $45K despite ETF outflows topping $1 billion and traders eyeing $40K"
+    "Crypto theft hits record $10B in 2026 as North Korean hackers drive losses: Chainalysis"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-17T08:41:08Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
+   "previous_fetch": "2026-12-18T08:35:13Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
    "added": [
+    "$11.09M",
+    "$0.0111",
+    "$2.97M",
+    "$10.47M",
+    "$0.0105",
+    "$4.25M",
+    "$915.01K",
+    "$0.0₃9173",
+    "$824.75K"
+   ],
+   "removed": [
     "$4.29M",
     "$0.0043",
     "$1.24M",
@@ -85,36 +107,64 @@
     "$118.51K",
     "$0.0₃1185",
     "$408.24K"
-   ],
-   "removed": [
-    "$12.98M",
-    "$0.0130",
-    "$4.09M",
-    "$9.99M",
-    "$0.0099",
-    "$1.37M",
-    "$151.68K",
-    "$0.0₃1516",
-    "$674.49K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-17T08:41:08Z",
-   "fetched_at": "2026-12-18T08:35:13Z",
+   "previous_fetch": "2026-12-18T08:35:13Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
    "added": [
-    "$1.749T",
-    "$73.47B"
+    "$1.826T",
+    "$71.427B"
    ],
    "removed": [
-    "$1.75T",
-    "$72.908B"
+    "$1.749T",
+    "$73.47B"
+   ]
+  },
+  {
+   "id": "jupiter",
+   "name": "Jupiter (Developer Platform)",
+   "url": "https://portal.jup.ag/pricing",
+   "previous_fetch": "2026-10-29T08:43:50Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
+   "added": [
+    "Includes 25M credits each month. Usage beyond your allowance is billed.",
+    "Includes 100M credits each month. Usage beyond your allowance is billed.",
+    "Includes 500M credits each month. Usage beyond your allowance is billed."
+   ],
+   "removed": [
+    "Includes 25M credits each month. Additional usage: $1 per million credits.",
+    "Includes 100M credits each month. Additional usage: $1 per million credits.",
+    "Includes 500M credits each month. Additional usage: $1 per million credits."
+   ]
+  },
+  {
+   "id": "jupitertokens",
+   "name": "Jupiter Tokens API",
+   "url": "https://portal.jup.ag/pricing",
+   "previous_fetch": "2026-10-29T08:43:50Z",
+   "fetched_at": "2026-12-19T08:15:45Z",
+   "added": [
+    "Includes 25M credits each month. Usage beyond your allowance is billed.",
+    "Includes 100M credits each month. Usage beyond your allowance is billed.",
+    "Includes 500M credits each month. Usage beyond your allowance is billed."
+   ],
+   "removed": [
+    "Includes 25M credits each month. Additional usage: $1 per million credits.",
+    "Includes 100M credits each month. Additional usage: $1 per million credits.",
+    "Includes 500M credits each month. Additional usage: $1 per million credits."
    ]
   }
  ],
  "failed": [
+  {
+   "id": "trendspider",
+   "url": "https://trendspider.com/pricing/",
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzeag5x5r', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -148,12 +198,22 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpz7ds_ssh', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpw9nsntfr/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def'"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "messari",
    "url": "https://messari.io/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
+  },
+  {
+   "id": "oneinch",
+   "url": "https://business.1inch.com/portal/pricing",
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmps71g7qs1', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",

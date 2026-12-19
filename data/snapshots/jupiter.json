@@ -1,8 +1,8 @@
 {
  "id": "jupiter",
  "url": "https://portal.jup.ag/pricing",
- "fetched_at": "2026-10-29T08:43:50Z",
- "sha256": "270a1794970ef90ff456b05134f1041e36574de5a73039910ee06f24eb19bfa6",
+ "fetched_at": "2026-12-19T08:15:45Z",
+ "sha256": "1fc417b186b4a5b68095b95ac15729eb0c1495b6c098051818c2206122a16aec",
  "lines": [
   "Start for free, scale as you grow. All paid plans include access to Jupiter's full API suite.",
   "Quota limits and pricing at a glance across every plan.",
@@ -24,13 +24,13 @@
   "2 months free",
   "Unlimited usage",
   "1 request/second",
-  "Includes 25M credits each month. Additional usage: $1 per million credits.",
+  "Includes 25M credits each month. Usage beyond your allowance is billed.",
   "25M included credits",
   "10 requests/second",
-  "Includes 100M credits each month. Additional usage: $1 per million credits.",
+  "Includes 100M credits each month. Usage beyond your allowance is billed.",
   "100M included credits",
   "50 requests/second",
-  "Includes 500M credits each month. Additional usage: $1 per million credits.",
+  "Includes 500M credits each month. Usage beyond your allowance is billed.",
   "500M included credits",
   "150 requests/second"
  ]

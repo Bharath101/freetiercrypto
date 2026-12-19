@@ -1,12 +1,13 @@
 {
  "id": "dune",
  "url": "https://dune.com/pricing",
- "fetched_at": "2026-12-09T15:11:59Z",
- "sha256": "47ea5508720a61994f0a5be8009f262a66703ccdcfac8a5ec131ac041ec8c576",
+ "fetched_at": "2026-12-19T08:15:45Z",
+ "sha256": "cccd87ef6cab9aababf7473a8ecf137bd29f073eb15f9f618896d4d348ae47e8",
  "lines": [
   "How does the monthly credit limit work?",
   "What happens if I exceed my monthly limit?",
   "Can I change my plan anytime?",
-  "Do you offer annual discounts?"
+  "Do you offer annual discounts?",
+  "Upgrade plan"
  ]
 }

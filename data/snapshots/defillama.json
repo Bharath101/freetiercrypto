@@ -1,8 +1,8 @@
 {
  "id": "defillama",
  "url": "https://defillama.com/subscription",
- "fetched_at": "2026-12-10T17:03:51Z",
- "sha256": "d403e25b2921f50d39ca526c518ee1d6065b80eba909e45cb9377ae88eccfe59",
+ "fetched_at": "2026-12-19T08:15:45Z",
+ "sha256": "fa176e938df8865efe8ab9e9588527acc654afef5b1e3c95d44e2fbfbf6c2f3d",
  "lines": [
   "Monthly",
   "Yearly",
@@ -14,10 +14,12 @@
   "$40.83",
   "7-day free trial available",
   "Includes all Free tier features",
+  "alerts",
   "Includes all Pro tier features",
   "Increased rate limit: 1,000 requests / minute, 1M calls / month",
   "$0.60 per 1,000 calls beyond the 1M limit",
   "$490/year",
+  "Alerts to Telegram, email and Slack",
   "Free public API endpoints",
   "Increased rate limits (1000 requests/minute)",
   "Increased monthly call volume (1M calls/month)",
