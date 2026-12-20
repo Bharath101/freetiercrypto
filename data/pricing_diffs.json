@@ -1,92 +1,61 @@
 {
- "checked_at": "2026-12-19T08:15:45Z",
+ "checked_at": "2026-12-20T08:31:03Z",
  "checked": 67,
- "unchanged": 41,
+ "unchanged": 47,
  "baselined": [],
  "changed": [
   {
-   "id": "gocharting",
-   "name": "GoCharting",
-   "url": "https://gocharting.com/pricing",
-   "previous_fetch": "2026-11-24T12:45:27Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [],
+   "id": "trendspider",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/pricing/",
+   "previous_fetch": "2026-12-17T08:41:08Z",
+   "fetched_at": "2026-12-20T08:31:03Z",
+   "added": [
+    "$75 in account credit",
+    "test drive any plan for 7 days for $5",
+    "The $5 trial and $291 bonus both end Sunday at 11:59 PM ET.",
+    "Start a 7-Day Trial"
+   ],
    "removed": [
-    "50% off annual plans"
+    "$100 in account credit",
+    "free 7-day trial",
+    "Start a Free Trial",
+    "FREE"
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
+   "previous_fetch": "2026-12-19T08:15:45Z",
+   "fetched_at": "2026-12-20T08:31:03Z",
    "added": [
+    "$1.78T",
+    "$39.008B"
+   ],
+   "removed": [
     "$1.826T",
     "$71.427B"
-   ],
-   "removed": [
-    "$1.749T",
-    "$73.47B"
-   ]
-  },
-  {
-   "id": "santiment",
-   "name": "Santiment (Sanbase)",
-   "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
-    "Get free demo"
-   ],
-   "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ]
-  },
-  {
-   "id": "dune",
-   "name": "Dune",
-   "url": "https://dune.com/pricing",
-   "previous_fetch": "2026-12-09T15:11:59Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [
-    "Upgrade plan"
-   ],
-   "removed": []
-  },
-  {
-   "id": "defillama",
-   "name": "DefiLlama",
-   "url": "https://defillama.com/subscription",
-   "previous_fetch": "2026-12-10T17:03:51Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [
-    "alerts",
-    "Alerts to Telegram, email and Slack"
-   ],
-   "removed": []
-  },
-  {
-   "id": "whalealert",
-   "name": "Whale Alert",
-   "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [
-    "US spot crypto ETFs post $842.6M weekly outflows as Bitcoin funds lead redemptions"
-   ],
-   "removed": [
-    "Crypto theft hits record $10B in 2026 as North Korean hackers drive losses: Chainalysis"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
+   "previous_fetch": "2026-12-19T08:15:45Z",
+   "fetched_at": "2026-12-20T08:31:03Z",
    "added": [
+    "$5.72M",
+    "$0.0057",
+    "$2.77M",
+    "$8.53M",
+    "$0.0085",
+    "$1.44M",
+    "$3.85M",
+    "$0.0038",
+    "$2.48M"
+   ],
+   "removed": [
     "$11.09M",
     "$0.0111",
     "$2.97M",
@@ -96,75 +65,25 @@
     "$915.01K",
     "$0.0₃9173",
     "$824.75K"
-   ],
-   "removed": [
-    "$4.29M",
-    "$0.0043",
-    "$1.24M",
-    "$8.41M",
-    "$0.0084",
-    "$1.44M",
-    "$118.51K",
-    "$0.0₃1185",
-    "$408.24K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
+   "previous_fetch": "2026-12-19T08:15:45Z",
+   "fetched_at": "2026-12-20T08:31:03Z",
    "added": [
+    "$1.78T",
+    "$39.008B"
+   ],
+   "removed": [
     "$1.826T",
     "$71.427B"
-   ],
-   "removed": [
-    "$1.749T",
-    "$73.47B"
-   ]
-  },
-  {
-   "id": "jupiter",
-   "name": "Jupiter (Developer Platform)",
-   "url": "https://portal.jup.ag/pricing",
-   "previous_fetch": "2026-10-29T08:43:50Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [
-    "Includes 25M credits each month. Usage beyond your allowance is billed.",
-    "Includes 100M credits each month. Usage beyond your allowance is billed.",
-    "Includes 500M credits each month. Usage beyond your allowance is billed."
-   ],
-   "removed": [
-    "Includes 25M credits each month. Additional usage: $1 per million credits.",
-    "Includes 100M credits each month. Additional usage: $1 per million credits.",
-    "Includes 500M credits each month. Additional usage: $1 per million credits."
-   ]
-  },
-  {
-   "id": "jupitertokens",
-   "name": "Jupiter Tokens API",
-   "url": "https://portal.jup.ag/pricing",
-   "previous_fetch": "2026-10-29T08:43:50Z",
-   "fetched_at": "2026-12-19T08:15:45Z",
-   "added": [
-    "Includes 25M credits each month. Usage beyond your allowance is billed.",
-    "Includes 100M credits each month. Usage beyond your allowance is billed.",
-    "Includes 500M credits each month. Usage beyond your allowance is billed."
-   ],
-   "removed": [
-    "Includes 25M credits each month. Additional usage: $1 per million credits.",
-    "Includes 100M credits each month. Additional usage: $1 per million credits.",
-    "Includes 500M credits each month. Additional usage: $1 per million credits."
    ]
   }
  ],
  "failed": [
-  {
-   "id": "trendspider",
-   "url": "https://trendspider.com/pricing/",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzeag5x5r', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
-  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -198,7 +117,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpw9nsntfr/Default/Storage/ext/nmmhkkegccagdldgiimedpiccmgmieda/def'"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpnj82v1rv', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -211,9 +130,14 @@
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
   },
   {
+   "id": "bubblemaps",
+   "url": "https://pro.bubblemaps.io/api/plans",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmps71g7qs1', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpvwjtk79p', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
@@ -233,7 +157,7 @@
   {
    "id": "axiom",
    "url": "https://docs.axiom.trade/getting-started/fees/axiom-fees",
-   "error": "fetch_http: HTTPError: 404 Client Error: Not Found for url: https://docs.axiom.trade/getting-started/fees/axiom-fees"
+   "error": "fetch_http: ConnectionError: HTTPSConnectionPool(host='docs.axiom.trade', port=443): Max retries exceeded with url: /getting-started/fees/axiom-fees (Caused by NameResolutionError(\"HTTPSConnection(host='docs.axiom.trade', port=443): Failed to resolve 'docs.axiom.trade' ([Errno -5] No address associa"
   },
   {
    "id": "photon",
