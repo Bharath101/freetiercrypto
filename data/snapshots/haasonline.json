@@ -1,10 +1,10 @@
 {
  "id": "haasonline",
  "url": "https://haasonline.com/pricing/",
- "fetched_at": "2026-12-14T17:47:38Z",
- "sha256": "09c4be6e8c1bd2d0729d3a5d21b3e93c4a97268c23700fada524a4463b497a33",
+ "fetched_at": "2026-12-21T09:19:53Z",
+ "sha256": "80c3d35655f15085ef08f2527d09d180df70d71a6e57a16b6d1d0b866c1e5959",
  "lines": [
-  "Draw the Line, Take the Trade: Price Alerts That Open a Smart Trade",
+  "Webhook Notifications: Send Your Alerts to Your Own Server",
   "Hassle-free trade bots from the Cloud",
   "risk-free",
   "Control your bots with AI — TradeServer plan",

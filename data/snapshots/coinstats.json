@@ -1,10 +1,12 @@
 {
  "id": "coinstats",
  "url": "https://coinstats.app/pricing/",
- "fetched_at": "2026-12-17T08:41:08Z",
- "sha256": "60d709ebe02914b19fec97b207a06d1594111b5e4c3dd77b5c25817d04ecc69f",
+ "fetched_at": "2026-12-21T09:19:53Z",
+ "sha256": "963ac201b254fa2640ceebf5fd4b6464f718c553f3127b9d10462b1c1ff46227",
  "lines": [
   ". $50K in prizes.",
+  "$0.00T",
+  "$000.00B",
   "Start Free Trial",
   "$13.99/mo after trial.",
   "save up to 13% with yearly",

@@ -1,50 +1,139 @@
 {
- "checked_at": "2026-12-20T08:31:03Z",
+ "checked_at": "2026-12-21T09:19:53Z",
  "checked": 67,
- "unchanged": 47,
+ "unchanged": 43,
  "baselined": [],
  "changed": [
   {
    "id": "trendspider",
    "name": "TrendSpider",
    "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-17T08:41:08Z",
-   "fetched_at": "2026-12-20T08:31:03Z",
+   "previous_fetch": "2026-12-20T08:31:03Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
    "added": [
-    "$75 in account credit",
-    "test drive any plan for 7 days for $5",
-    "The $5 trial and $291 bonus both end Sunday at 11:59 PM ET.",
-    "Start a 7-Day Trial"
+    "$50 in account credit",
+    "3 months of SignalStack Basic free",
+    "(worth $81).",
+    "Last call for account credit: Wednesday at 11:59 PM ET."
    ],
    "removed": [
-    "$100 in account credit",
-    "free 7-day trial",
-    "Start a Free Trial",
-    "FREE"
+    "$75 in account credit",
+    "test drive any plan for 7 days for $5",
+    "3 months of SignalStack Premium free",
+    "(worth $291).",
+    "The $5 trial and $291 bonus both end Sunday at 11:59 PM ET."
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-19T08:15:45Z",
-   "fetched_at": "2026-12-20T08:31:03Z",
+   "previous_fetch": "2026-12-20T08:31:03Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
    "added": [
-    "$1.78T",
-    "$39.008B"
+    "$1.761T",
+    "$45.807B"
    ],
    "removed": [
-    "$1.826T",
-    "$71.427B"
+    "$1.78T",
+    "$39.008B"
+   ]
+  },
+  {
+   "id": "bitsgap",
+   "name": "Bitsgap",
+   "url": "https://bitsgap.com/pricing",
+   "previous_fetch": "2026-12-08T13:30:48Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
+   "added": [
+    "Plans & Pricing. Starting at $ 15/mo | Bitsgap",
+    "$15",
+    "You save $164 a year",
+    "$37",
+    "You save $389 a year",
+    "$79",
+    "You save $840 a year"
+   ],
+   "removed": [
+    "Plans & Pricing. Starting at $ 23/mo | Bitsgap",
+    "$23",
+    "You save $72 a year",
+    "$55",
+    "You save $168 a year",
+    "$119",
+    "You save $360 a year"
+   ]
+  },
+  {
+   "id": "haasonline",
+   "name": "HaasOnline",
+   "url": "https://haasonline.com/pricing/",
+   "previous_fetch": "2026-12-14T17:47:38Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
+   "added": [
+    "Webhook Notifications: Send Your Alerts to Your Own Server"
+   ],
+   "removed": [
+    "Draw the Line, Take the Trade: Price Alerts That Open a Smart Trade"
+   ]
+  },
+  {
+   "id": "santiment",
+   "name": "Santiment (Sanbase)",
+   "url": "https://app.santiment.net/pricing",
+   "previous_fetch": "2026-12-19T08:15:45Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
+   "added": [
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
+   ],
+   "removed": [
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
+   ]
+  },
+  {
+   "id": "coinstats",
+   "name": "CoinStats",
+   "url": "https://coinstats.app/pricing/",
+   "previous_fetch": "2026-12-17T08:41:08Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
+   "added": [
+    "$0.00T",
+    "$000.00B"
+   ],
+   "removed": []
+  },
+  {
+   "id": "whalealert",
+   "name": "Whale Alert",
+   "url": "https://whale-alert.io/pricing",
+   "previous_fetch": "2026-12-19T08:15:45Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
+   "added": [
+    "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach"
+   ],
+   "removed": [
+    "US spot crypto ETFs post $842.6M weekly outflows as Bitcoin funds lead redemptions"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-19T08:15:45Z",
-   "fetched_at": "2026-12-20T08:31:03Z",
+   "previous_fetch": "2026-12-20T08:31:03Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
    "added": [
+    "$4.84M",
+    "$0.0048",
+    "$3.99M",
+    "$657.29K",
+    "$0.0₃6576",
+    "$591.57K",
+    "$347.81K",
+    "$0.0₃3478",
+    "$393.06K"
+   ],
+   "removed": [
     "$5.72M",
     "$0.0057",
     "$2.77M",
@@ -54,32 +143,21 @@
     "$3.85M",
     "$0.0038",
     "$2.48M"
-   ],
-   "removed": [
-    "$11.09M",
-    "$0.0111",
-    "$2.97M",
-    "$10.47M",
-    "$0.0105",
-    "$4.25M",
-    "$915.01K",
-    "$0.0₃9173",
-    "$824.75K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-19T08:15:45Z",
-   "fetched_at": "2026-12-20T08:31:03Z",
+   "previous_fetch": "2026-12-20T08:31:03Z",
+   "fetched_at": "2026-12-21T09:19:53Z",
    "added": [
-    "$1.78T",
-    "$39.008B"
+    "$1.761T",
+    "$45.807B"
    ],
    "removed": [
-    "$1.826T",
-    "$71.427B"
+    "$1.78T",
+    "$39.008B"
    ]
   }
  ],
@@ -87,7 +165,7 @@
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
-   "error": "fetch_http: HTTPError: 404 Client Error: Not Found for url: https://www.coinigy.com/pricing"
+   "error": "fetch_http: SSLError: HTTPSConnectionPool(host='www.coinigy.com', port=443): Max retries exceeded with url: /pricing (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
   },
   {
    "id": "altfins",
@@ -117,7 +195,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpnj82v1rv', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpcc4kr7z_', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -133,11 +211,6 @@
    "id": "bubblemaps",
    "url": "https://pro.bubblemaps.io/api/plans",
    "error": "fetch_http: only 0 pricing lines"
-  },
-  {
-   "id": "oneinch",
-   "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpvwjtk79p', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
