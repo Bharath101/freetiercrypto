@@ -1,17 +1,17 @@
 {
  "id": "ledger",
  "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
- "fetched_at": "2026-12-14T17:47:38Z",
- "sha256": "5c76201ca5c557ffcbdd98ce4fc38e734ddef8cbc3fcbc6f996d7f96795f0a95",
+ "fetched_at": "2026-12-22T09:18:41Z",
+ "sha256": "b407e8cd9503d8143045783ad30b67f95aa3324d897bb7a82898f69f8c9e80c5",
  "lines": [
   "Free to be yourself, the most playful signer to manage your money, logins and life with clarity.",
-  "$143",
-  "$174",
+  "$179",
+  "$249",
   "Transaction Check - detect common scams with ease",
   "or up to 150 transactions",
   "$399",
-  "$79",
-  "$62",
+  "$99",
+  "$69",
   "Credit card-sized"
  ]
 }

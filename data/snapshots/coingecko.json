@@ -1,11 +1,11 @@
 {
  "id": "coingecko",
  "url": "https://www.coingecko.com/en/api/pricing",
- "fetched_at": "2026-12-21T09:19:53Z",
- "sha256": "a482032d719dc9e74fe039459f867059b8900474bff841d06ce977b6300198de",
+ "fetched_at": "2026-12-22T09:18:41Z",
+ "sha256": "6e4e73a5d9c635f72b93a35c4793d290fbb67073ace233f07cc53a9907833d9b",
  "lines": [
-  "$1.761T",
-  "$45.807B",
+  "$1.721T",
+  "$56.871B",
   "Free Trial",
   "Same request, fewer credits used",
   "Credit usage for:",
