@@ -1,26 +1,16 @@
 {
- "checked_at": "2026-12-22T09:18:41Z",
+ "checked_at": "2026-12-23T08:57:09Z",
  "checked": 67,
- "unchanged": 46,
+ "unchanged": 47,
  "baselined": [],
  "changed": [
   {
    "id": "tradingview",
    "name": "TradingView",
    "url": "https://www.tradingview.com/pricing/",
-   "previous_fetch": "2026-12-07T11:52:21Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
+   "previous_fetch": "2026-12-22T09:18:41Z",
+   "fetched_at": "2026-12-23T08:57:09Z",
    "added": [
-    "Special price: C$19.95 / mo",
-    "C$48",
-    "Special price: C$41.95 / mo",
-    "C$96",
-    "Special price: C$82.95 / mo",
-    "C$180",
-    "Special price: C$279.92 / mo",
-    "C$672"
-   ],
-   "removed": [
     "Special price: $12.95 / mo",
     "$24",
     "Special price: $29.95 / mo",
@@ -29,71 +19,62 @@
     "$120",
     "Special price: $199.95 / mo",
     "$480"
+   ],
+   "removed": [
+    "Special price: C$19.95 / mo",
+    "C$48",
+    "Special price: C$41.95 / mo",
+    "C$96",
+    "Special price: C$82.95 / mo",
+    "C$180",
+    "Special price: C$279.92 / mo",
+    "C$672"
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-21T09:19:53Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
+   "previous_fetch": "2026-12-22T09:18:41Z",
+   "fetched_at": "2026-12-23T08:57:09Z",
    "added": [
+    "$1.814T",
+    "$77.842B"
+   ],
+   "removed": [
     "$1.721T",
     "$56.871B"
-   ],
-   "removed": [
-    "$1.761T",
-    "$45.807B"
-   ]
-  },
-  {
-   "id": "ledger",
-   "name": "Ledger",
-   "url": "https://shop.ledger.com/pages/hardware-wallets-comparison",
-   "previous_fetch": "2026-12-14T17:47:38Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
-   "added": [
-    "$179",
-    "$249",
-    "$99",
-    "$69"
-   ],
-   "removed": [
-    "$143",
-    "$174",
-    "$79",
-    "$62"
-   ]
-  },
-  {
-   "id": "tangem",
-   "name": "Tangem",
-   "url": "https://tangem.com/en/pricing/",
-   "previous_fetch": "2026-12-15T21:56:44Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
-   "added": [],
-   "removed": [
-    "Yearly Recap 2025"
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-21T09:19:53Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
-   "added": [],
-   "removed": [
-    "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach"
-   ]
+   "previous_fetch": "2026-12-22T09:18:41Z",
+   "fetched_at": "2026-12-23T08:57:09Z",
+   "added": [
+    "Bitcoin Holds Near $45K as ETF Outflows Persist Ahead of U.S. Inflation Data"
+   ],
+   "removed": []
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-21T09:19:53Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
+   "previous_fetch": "2026-12-22T09:18:41Z",
+   "fetched_at": "2026-12-23T08:57:09Z",
    "added": [
+    "$6.93M",
+    "$0.0069",
+    "$1.41M",
+    "$15.38M",
+    "$0.0154",
+    "$1.13M",
+    "$822.84K",
+    "$0.0₃8248",
+    "$1.02M"
+   ],
+   "removed": [
     "$8.89M",
     "$0.0089",
     "$2.00M",
@@ -103,32 +84,21 @@
     "$1.15M",
     "$0.0011",
     "$1.12M"
-   ],
-   "removed": [
-    "$4.84M",
-    "$0.0048",
-    "$3.99M",
-    "$657.29K",
-    "$0.0₃6576",
-    "$591.57K",
-    "$347.81K",
-    "$0.0₃3478",
-    "$393.06K"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-21T09:19:53Z",
-   "fetched_at": "2026-12-22T09:18:41Z",
+   "previous_fetch": "2026-12-22T09:18:41Z",
+   "fetched_at": "2026-12-23T08:57:09Z",
    "added": [
-    "$1.721T",
-    "$56.871B"
+    "$1.814T",
+    "$77.842B"
    ],
    "removed": [
-    "$1.761T",
-    "$45.807B"
+    "$1.721T",
+    "$56.871B"
    ]
   }
  ],
@@ -141,7 +111,7 @@
   {
    "id": "altfins",
    "url": "https://altfins.com/pricing/",
-   "error": "fetch_http: only 0 pricing lines"
+   "error": "fetch_http: only 1 pricing lines"
   },
   {
    "id": "tradesanta",
@@ -166,7 +136,12 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpkzucn8lq', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpbjsr9mch', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "messari",
@@ -176,7 +151,7 @@
   {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpo4rlffe0', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpxx5v87b0/Default'"
   },
   {
    "id": "rango",
