@@ -1,104 +1,68 @@
 {
- "checked_at": "2026-12-23T08:57:09Z",
+ "checked_at": "2026-12-24T09:05:15Z",
  "checked": 67,
- "unchanged": 47,
+ "unchanged": 46,
  "baselined": [],
  "changed": [
   {
-   "id": "tradingview",
-   "name": "TradingView",
-   "url": "https://www.tradingview.com/pricing/",
-   "previous_fetch": "2026-12-22T09:18:41Z",
-   "fetched_at": "2026-12-23T08:57:09Z",
+   "id": "trendspider",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/pricing/",
+   "previous_fetch": "2026-12-21T09:19:53Z",
+   "fetched_at": "2026-12-24T09:05:15Z",
    "added": [
-    "Special price: $12.95 / mo",
-    "$24",
-    "Special price: $29.95 / mo",
-    "$60",
-    "Special price: $59.95 / mo",
-    "$120",
-    "Special price: $199.95 / mo",
-    "$480"
+    "1 month of SignalStack Basic free"
    ],
    "removed": [
-    "Special price: C$19.95 / mo",
-    "C$48",
-    "Special price: C$41.95 / mo",
-    "C$96",
-    "Special price: C$82.95 / mo",
-    "C$180",
-    "Special price: C$279.92 / mo",
-    "C$672"
+    "$50 in account credit",
+    "3 months of SignalStack Basic free",
+    "(worth $81).",
+    "Last call for account credit: Wednesday at 11:59 PM ET.",
+    "Start a 7-Day Trial",
+    "/mo paid yearly"
    ]
   },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-22T09:18:41Z",
-   "fetched_at": "2026-12-23T08:57:09Z",
+   "previous_fetch": "2026-12-23T08:57:09Z",
+   "fetched_at": "2026-12-24T09:05:15Z",
    "added": [
-    "$1.814T",
-    "$77.842B"
+    "$1.836T",
+    "$56.439B"
    ],
    "removed": [
-    "$1.721T",
-    "$56.871B"
+    "$1.814T",
+    "$77.842B"
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-22T09:18:41Z",
-   "fetched_at": "2026-12-23T08:57:09Z",
+   "previous_fetch": "2026-12-23T08:57:09Z",
+   "fetched_at": "2026-12-24T09:05:15Z",
    "added": [
-    "Bitcoin Holds Near $45K as ETF Outflows Persist Ahead of U.S. Inflation Data"
-   ],
-   "removed": []
-  },
-  {
-   "id": "dextools",
-   "name": "DEXTools",
-   "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-22T09:18:41Z",
-   "fetched_at": "2026-12-23T08:57:09Z",
-   "added": [
-    "$6.93M",
-    "$0.0069",
-    "$1.41M",
-    "$15.38M",
-    "$0.0154",
-    "$1.13M",
-    "$822.84K",
-    "$0.0₃8248",
-    "$1.02M"
+    "Bitcoin whale withdrawals come amid 2026 rout that sent BTC from above $87,000 to as low as $40,782"
    ],
    "removed": [
-    "$8.89M",
-    "$0.0089",
-    "$2.00M",
-    "$1.74M",
-    "$0.0017",
-    "$959.89K",
-    "$1.15M",
-    "$0.0011",
-    "$1.12M"
+    "Bitcoin Holds Near $45K as ETF Outflows Persist Ahead of U.S. Inflation Data"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-22T09:18:41Z",
-   "fetched_at": "2026-12-23T08:57:09Z",
+   "previous_fetch": "2026-12-23T08:57:09Z",
+   "fetched_at": "2026-12-24T09:05:15Z",
    "added": [
-    "$1.814T",
-    "$77.842B"
+    "$1.836T",
+    "$56.439B"
    ],
    "removed": [
-    "$1.721T",
-    "$56.871B"
+    "$1.814T",
+    "$77.842B"
    ]
   }
  ],
@@ -136,7 +100,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpbjsr9mch', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpb_ea0ie1', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "glassnode",
@@ -149,9 +113,19 @@
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
   },
   {
+   "id": "bubblemaps",
+   "url": "https://pro.bubblemaps.io/api/plans",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
+   "id": "dextools",
+   "url": "https://www.dextools.io/app/en/pricing",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpxx5v87b0/Default'"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp07dqcb_x', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
