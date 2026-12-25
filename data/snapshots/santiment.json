@@ -1,8 +1,8 @@
 {
  "id": "santiment",
  "url": "https://app.santiment.net/pricing",
- "fetched_at": "2026-12-21T09:19:53Z",
- "sha256": "3cdd33c0b92706c56e78628eff5f6149a5e708055464eb01814553dc566fefda",
+ "fetched_at": "2026-12-25T09:17:14Z",
+ "sha256": "15d9aab3057cf424587ac21fd2b2a5539b684bcd1cbcb6735ecabe054d05e434",
  "lines": [
   "Pricing for Crypto Analytic Tools - Start a Free Trial",
   "Alerts",
@@ -20,7 +20,8 @@
   "Alert durations",
   "Unlimited",
   "with your transaction details, and the team will promptly add the subscription to your account.",
-  "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free.",
+  "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+  "Get free demo",
   "Subscribe to the monthly Digest!"
  ]
 }
