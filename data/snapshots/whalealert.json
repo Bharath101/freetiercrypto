@@ -1,8 +1,8 @@
 {
  "id": "whalealert",
  "url": "https://whale-alert.io/pricing",
- "fetched_at": "2026-12-25T09:17:14Z",
- "sha256": "920ead769f05bf59d4c5ff3677b482b0171d9542eda504597abe4bf59ee62f0c",
+ "fetched_at": "2026-12-26T08:52:26Z",
+ "sha256": "26910d19d7ce44d9c2580fe4e234c135534a953962662ec04b9c34eb8ed999a3",
  "lines": [
   "Home | Whale Alert",
   "Alerts",
@@ -14,6 +14,7 @@
   "Create your own custom alerts -",
   "Free Trial",
   "Explore More Alerts",
+  "Coinbase confirms Christmas Day exploit after $84.6M drain",
   "The Whale Alert dashboard is the only tool you need to stay up to date",
   "with important crypto transactions, live analytics and breaking news.",
   "Transactions",

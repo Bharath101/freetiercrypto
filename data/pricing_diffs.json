@@ -1,102 +1,87 @@
 {
- "checked_at": "2026-12-25T09:17:14Z",
+ "checked_at": "2026-12-26T08:52:26Z",
  "checked": 67,
- "unchanged": 44,
+ "unchanged": 45,
  "baselined": [],
  "changed": [
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-24T09:05:15Z",
-   "fetched_at": "2026-12-25T09:17:14Z",
+   "previous_fetch": "2026-12-25T09:17:14Z",
+   "fetched_at": "2026-12-26T08:52:26Z",
    "added": [
-    "$1.892T",
-    "$78.91B"
+    "$1.835T",
+    "$58.157B"
    ],
    "removed": [
-    "$1.836T",
-    "$56.439B"
+    "$1.892T",
+    "$78.91B"
+   ]
+  },
+  {
+   "id": "gunbot",
+   "name": "Gunbot",
+   "url": "https://www.gunbot.com/",
+   "previous_fetch": "2026-12-14T17:47:38Z",
+   "fetched_at": "2026-12-26T08:52:26Z",
+   "added": [
+    "Unlimited for existing owners"
+   ],
+   "removed": []
+  },
+  {
+   "id": "cointracking",
+   "name": "CoinTracking",
+   "url": "https://cointracking.info/pricing/",
+   "previous_fetch": "2026-12-01T19:40:32Z",
+   "fetched_at": "2026-12-26T08:52:26Z",
+   "added": [
+    "On request"
+   ],
+   "removed": [
+    "$1,799",
+    "$299"
    ]
   },
   {
    "id": "santiment",
    "name": "Santiment (Sanbase)",
    "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-21T09:19:53Z",
-   "fetched_at": "2026-12-25T09:17:14Z",
+   "previous_fetch": "2026-12-25T09:17:14Z",
+   "fetched_at": "2026-12-26T08:52:26Z",
    "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
-    "Get free demo"
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ],
    "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ]
-  },
-  {
-   "id": "coinstats",
-   "name": "CoinStats",
-   "url": "https://coinstats.app/pricing/",
-   "previous_fetch": "2026-12-21T09:19:53Z",
-   "fetched_at": "2026-12-25T09:17:14Z",
-   "added": [],
-   "removed": [
-    ". $50K in prizes."
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-24T09:05:15Z",
-   "fetched_at": "2026-12-25T09:17:14Z",
-   "added": [],
-   "removed": [
-    "Bitcoin whale withdrawals come amid 2026 rout that sent BTC from above $87,000 to as low as $40,782"
-   ]
-  },
-  {
-   "id": "dextools",
-   "name": "DEXTools",
-   "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-23T08:57:09Z",
-   "fetched_at": "2026-12-25T09:17:14Z",
+   "previous_fetch": "2026-12-25T09:17:14Z",
+   "fetched_at": "2026-12-26T08:52:26Z",
    "added": [
-    "$19.16M",
-    "$0.0191",
-    "$3.58M",
-    "$2.41M",
-    "$0.0024",
-    "$1.31M",
-    "$5.97M",
-    "$0.0059",
-    "$2.25M"
+    "Coinbase confirms Christmas Day exploit after $84.6M drain"
    ],
-   "removed": [
-    "$6.93M",
-    "$0.0069",
-    "$1.41M",
-    "$15.38M",
-    "$0.0154",
-    "$1.13M",
-    "$822.84K",
-    "$0.0₃8248",
-    "$1.02M"
-   ]
+   "removed": []
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-24T09:05:15Z",
-   "fetched_at": "2026-12-25T09:17:14Z",
+   "previous_fetch": "2026-12-25T09:17:14Z",
+   "fetched_at": "2026-12-26T08:52:26Z",
    "added": [
-    "$1.892T",
-    "$78.91B"
+    "$1.835T",
+    "$58.157B"
    ],
    "removed": [
-    "$1.836T",
-    "$56.439B"
+    "$1.892T",
+    "$78.91B"
    ]
   }
  ],
@@ -117,11 +102,6 @@
    "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://tradesanta.com/en/pricing"
   },
   {
-   "id": "cointracker",
-   "url": "https://www.cointracker.io/pricing",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://www.cointracker.io/pricing"
-  },
-  {
    "id": "koinx",
    "url": "https://www.koinx.com/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://www.koinx.com/pricing"
@@ -139,12 +119,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpu4th5t96', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
-  },
-  {
-   "id": "glassnode",
-   "url": "https://studio.glassnode.com/pricing",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpohp0tt7s', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",
@@ -157,9 +132,14 @@
    "error": "fetch_http: only 0 pricing lines"
   },
   {
+   "id": "dextools",
+   "url": "https://www.dextools.io/app/en/pricing",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmply90g6il', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpmg8w2ypw/Default'"
   },
   {
    "id": "rango",

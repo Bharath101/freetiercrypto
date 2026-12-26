@@ -1,8 +1,8 @@
 {
  "id": "cointracking",
  "url": "https://cointracking.info/pricing/",
- "fetched_at": "2026-12-01T19:40:32Z",
- "sha256": "4bf9e128cb8662ba9be002bddc1c768640a139c85aa30ef96d82ec9ab2d8d478",
+ "fetched_at": "2026-12-26T08:52:26Z",
+ "sha256": "ad9a975e3ebc657f5208b2b90d61f431facbb62f9e4bae124087c08ca1f4bea6",
  "lines": [
   "Ask ChatGPT, Claude or Codex about your portfolio and taxes. Free for every account.",
   "Try Free",
@@ -39,8 +39,7 @@
   "from â¬219/year",
   "Includes 3 unlimited accounts",
   "Advanced features: Group transactions per day, distribute funds, total client balance, and more",
-  "$1,799",
-  "$299",
+  "On request",
   "Does CoinTracking offer a free plan?",
   "How do transaction limits work in CoinTracking plans?",
   "Can I generate tax reports for multiple years with one CoinTracking plan?",
