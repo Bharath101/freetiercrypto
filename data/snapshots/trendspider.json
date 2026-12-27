@@ -1,8 +1,8 @@
 {
  "id": "trendspider",
  "url": "https://trendspider.com/pricing/",
- "fetched_at": "2026-12-24T09:05:15Z",
- "sha256": "53c63fe669801acc99736e73cc3e06327cd5b72c23f1bf8c0887693c39919fdc",
+ "fetched_at": "2026-12-27T09:07:37Z",
+ "sha256": "cbb7b55eff89d6d993e2362a3277a3cd651b2ed3f17d618f1f23a38a4afe32a1",
  "lines": [
   "Deploy Alerts & Bots",
   "Automate market monitoring, entries, exits, and execution with cloud-based alerts and no-code bots.",
@@ -17,7 +17,6 @@
   "The quick, easy and free calculators to help you ‘do the math’.",
   "Browse the Learning Center, a free encyclopedia about markets.",
   "which plan",
-  "1 month of SignalStack Basic free",
   "paid yearly",
   "Select this plan",
   "Alerts (365 days)",
