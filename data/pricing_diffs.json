@@ -1,54 +1,68 @@
 {
- "checked_at": "2026-12-27T09:07:37Z",
+ "checked_at": "2026-12-28T10:03:58Z",
  "checked": 67,
- "unchanged": 48,
+ "unchanged": 45,
  "baselined": [],
  "changed": [
-  {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-24T09:05:15Z",
-   "fetched_at": "2026-12-27T09:07:37Z",
-   "added": [],
-   "removed": [
-    "1 month of SignalStack Basic free"
-   ]
-  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-26T08:52:26Z",
-   "fetched_at": "2026-12-27T09:07:37Z",
+   "previous_fetch": "2026-12-27T09:07:37Z",
+   "fetched_at": "2026-12-28T10:03:58Z",
    "added": [
+    "$1.807T",
+    "$49.332B"
+   ],
+   "removed": [
     "$1.854T",
     "$30.854B",
     "Go Ad-free"
+   ]
+  },
+  {
+   "id": "santiment",
+   "name": "Santiment (Sanbase)",
+   "url": "https://app.santiment.net/pricing",
+   "previous_fetch": "2026-12-26T08:52:26Z",
+   "fetched_at": "2026-12-28T10:03:58Z",
+   "added": [
+    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
+    "Get free demo"
    ],
    "removed": [
-    "$1.835T",
-    "$58.157B"
+    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
    ]
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-26T08:52:26Z",
-   "fetched_at": "2026-12-27T09:07:37Z",
-   "added": [],
-   "removed": [
-    "Coinbase confirms Christmas Day exploit after $84.6M drain"
-   ]
+   "previous_fetch": "2026-12-27T09:07:37Z",
+   "fetched_at": "2026-12-28T10:03:58Z",
+   "added": [
+    "Bitcoin rebounds toward $50K as spot ETFs see $281.7 million inflows and altcoins rally"
+   ],
+   "removed": []
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-25T09:17:14Z",
-   "fetched_at": "2026-12-27T09:07:37Z",
+   "previous_fetch": "2026-12-27T09:07:37Z",
+   "fetched_at": "2026-12-28T10:03:58Z",
    "added": [
+    "$4.08M",
+    "$0.0040",
+    "$2.58M",
+    "$3.07M",
+    "$0.0030",
+    "$1.91M",
+    "$690.64K",
+    "$0.0₃6916",
+    "$2.16M"
+   ],
+   "removed": [
     "$554.65M",
     "$1.86K",
     "$3.35M",
@@ -58,37 +72,31 @@
     "$526.05K",
     "$0.0₃5260",
     "$415.41K"
-   ],
-   "removed": [
-    "$19.16M",
-    "$0.0191",
-    "$3.58M",
-    "$2.41M",
-    "$0.0024",
-    "$1.31M",
-    "$5.97M",
-    "$0.0059",
-    "$2.25M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-26T08:52:26Z",
-   "fetched_at": "2026-12-27T09:07:37Z",
+   "previous_fetch": "2026-12-27T09:07:37Z",
+   "fetched_at": "2026-12-28T10:03:58Z",
    "added": [
+    "$1.807T",
+    "$49.332B"
+   ],
+   "removed": [
     "$1.854T",
     "$30.854B",
     "Go Ad-free"
-   ],
-   "removed": [
-    "$1.835T",
-    "$58.157B"
    ]
   }
  ],
  "failed": [
+  {
+   "id": "trendspider",
+   "url": "https://trendspider.com/pricing/",
+   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmppfve6kvx/Default'"
+  },
   {
    "id": "coinigy",
    "url": "https://www.coinigy.com/pricing",
@@ -98,6 +106,11 @@
    "id": "altfins",
    "url": "https://altfins.com/pricing/",
    "error": "fetch_http: only 1 pricing lines"
+  },
+  {
+   "id": "bitsgap",
+   "url": "https://bitsgap.com/pricing",
+   "error": "fetch_http: HTTPError: 401 Client Error: Unauthorized for url: https://bitsgap.com/pricing"
   },
   {
    "id": "tradesanta",
@@ -122,7 +135,12 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzvtpkk5r', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpym3w63u5', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "messari",
@@ -132,7 +150,7 @@
   {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpm_1qd96x/Default'"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpzyt0ews2', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
