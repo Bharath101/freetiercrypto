@@ -1,8 +1,8 @@
 {
  "id": "summ",
  "url": "https://summ.com/pricing",
- "fetched_at": "2026-12-18T08:35:13Z",
- "sha256": "a69cc45e7a57ebcf5f824de11c1ead29d5e24d4484b086d245131b7eda6b851d",
+ "fetched_at": "2026-12-30T09:40:08Z",
+ "sha256": "736fbcca18df61bf0a7dce240ddf2b0185e54bd2265d60b62766c99fb579ab2d",
  "lines": [
   "$49",
   "Annual subscription.",
@@ -17,7 +17,6 @@
   "Get started for free",
   "No credit card required Â· Read-only access",
   "Handling over 500,000 transactions?",
-  "How many transactions do you have in total?",
   "How do I calculate tax on crypto-to-crypto transactions?",
   "Does Summ support NFT transactions?",
   "How does the free trial work?"
