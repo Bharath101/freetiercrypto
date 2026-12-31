@@ -1,8 +1,8 @@
 {
  "id": "coinmarketcap",
  "url": "https://coinmarketcap.com/api/pricing/",
- "fetched_at": "2026-12-18T08:35:13Z",
- "sha256": "30316bb75e41a1da7988d50878793022d5ef48031b255cd3a5e37b782a9792e4",
+ "fetched_at": "2026-12-31T09:41:19Z",
+ "sha256": "4c48ab9df2102ad314d28b3644c871d1de01ca5445d9aab1bd79ac9fdfdbd49d",
  "lines": [
   "🎉 10% off all yearly plans with code at checkout",
   "Monthly",
@@ -45,6 +45,7 @@
   "all include commercial use rights — the free",
   "monthly",
   "yearly",
-  "plan. For commercial applications, the"
+  "plan. For commercial applications, the",
+  "and above (Startup, Growth, Professional and Enterprise) and uses your plan's monthly API credits."
  ]
 }

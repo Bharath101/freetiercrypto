@@ -1,83 +1,67 @@
 {
- "checked_at": "2026-12-30T09:40:08Z",
+ "checked_at": "2026-12-31T09:41:19Z",
  "checked": 67,
- "unchanged": 45,
+ "unchanged": 48,
  "baselined": [],
  "changed": [
-  {
-   "id": "trendspider",
-   "name": "TrendSpider",
-   "url": "https://trendspider.com/pricing/",
-   "previous_fetch": "2026-12-29T09:48:55Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
-   "added": [],
-   "removed": [
-    "Start 14-Day Trial",
-    "/mo paid yearly",
-    "Explore Plan Options"
-   ]
-  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-29T09:48:55Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
+   "previous_fetch": "2026-12-30T09:40:08Z",
+   "fetched_at": "2026-12-31T09:41:19Z",
    "added": [
+    "$1.92T",
+    "$72.816B"
+   ],
+   "removed": [
     "$1.826T",
     "$54.376B",
     "Go Ad-free"
-   ],
-   "removed": [
-    "$1.819T",
-    "$50.49B"
    ]
   },
   {
-   "id": "summ",
-   "name": "Summ (formerly Crypto Tax Calculator)",
-   "url": "https://summ.com/pricing",
+   "id": "coinmarketcap",
+   "name": "CoinMarketCap (API)",
+   "url": "https://coinmarketcap.com/api/pricing/",
    "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
-   "added": [],
-   "removed": [
-    "How many transactions do you have in total?"
-   ]
-  },
-  {
-   "id": "santiment",
-   "name": "Santiment (Sanbase)",
-   "url": "https://app.santiment.net/pricing",
-   "previous_fetch": "2026-12-29T09:48:55Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
+   "fetched_at": "2026-12-31T09:41:19Z",
    "added": [
-    "Request a 100% free demo and talk to a product guru to find the Santiment tool(s) perfect for your needs.",
-    "Get free demo"
+    "and above (Startup, Growth, Professional and Enterprise) and uses your plan's monthly API credits."
    ],
-   "removed": [
-    "Explore Academy for articles, insights, documentation, an AI guide and more. Tons of crypto wisdom, all for free."
-   ]
+   "removed": []
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-29T09:48:55Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
+   "previous_fetch": "2026-12-30T09:40:08Z",
+   "fetched_at": "2026-12-31T09:41:19Z",
    "added": [
-    "Zcash price jumps 14% as Grayscale ETF attracts $25.9m in two days"
+    "Coinbase confirms Christmas Day hack cost it $87.5 million, blames it on Solana bug"
    ],
    "removed": [
-    "Bitcoin ETFs Extend Christmas Recovery With $449 Million in 3-Day Inflows"
+    "Zcash price jumps 14% as Grayscale ETF attracts $25.9m in two days"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-29T09:48:55Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
+   "previous_fetch": "2026-12-30T09:40:08Z",
+   "fetched_at": "2026-12-31T09:41:19Z",
    "added": [
+    "$359.05M",
+    "$0.0787",
+    "$1.25M",
+    "$30.16M",
+    "$0.1031",
+    "$973.52K",
+    "$53.15M",
+    "$1.0010",
+    "$13.26M"
+   ],
+   "removed": [
     "$1.61M",
     "$0.0016",
     "$1.75M",
@@ -87,33 +71,22 @@
     "$53.14M",
     "$1.0008",
     "$16.90M"
-   ],
-   "removed": [
-    "$1.96M",
-    "$0.0019",
-    "$2.72M",
-    "$177.83K",
-    "$0.0₃1798",
-    "$721.86K",
-    "$4.84M",
-    "$0.0048",
-    "$1.52M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-29T09:48:55Z",
-   "fetched_at": "2026-12-30T09:40:08Z",
+   "previous_fetch": "2026-12-30T09:40:08Z",
+   "fetched_at": "2026-12-31T09:41:19Z",
    "added": [
+    "$1.92T",
+    "$72.816B"
+   ],
+   "removed": [
     "$1.826T",
     "$54.376B",
     "Go Ad-free"
-   ],
-   "removed": [
-    "$1.819T",
-    "$50.49B"
    ]
   }
  ],
@@ -151,7 +124,7 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpxy6vpg6n', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp2f76i605', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "messari",
@@ -159,14 +132,9 @@
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
   },
   {
-   "id": "bubblemaps",
-   "url": "https://pro.bubblemaps.io/api/plans",
-   "error": "fetch_http: only 0 pricing lines"
-  },
-  {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmp_sjeo_c1/Default'"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpeydyst7z', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
   },
   {
    "id": "rango",
@@ -176,7 +144,7 @@
   {
    "id": "zapper",
    "url": "https://zapper.xyz/",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://zapper.xyz/"
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://opensea.io/?utm_source=zapper&utm_medium=redirect&utm_campaign=zapper_home"
   },
   {
    "id": "rugcheck",
