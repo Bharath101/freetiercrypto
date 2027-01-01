@@ -1,8 +1,8 @@
 {
  "id": "whalealert",
  "url": "https://whale-alert.io/pricing",
- "fetched_at": "2026-12-31T09:41:19Z",
- "sha256": "5a61152b355021a70b70f7288783d2bbade22154da699c15d91e1492bc0b9430",
+ "fetched_at": "2027-01-01T09:58:58Z",
+ "sha256": "920ead769f05bf59d4c5ff3677b482b0171d9542eda504597abe4bf59ee62f0c",
  "lines": [
   "Home | Whale Alert",
   "Alerts",
@@ -14,7 +14,6 @@
   "Create your own custom alerts -",
   "Free Trial",
   "Explore More Alerts",
-  "Coinbase confirms Christmas Day hack cost it $87.5 million, blames it on Solana bug",
   "The Whale Alert dashboard is the only tool you need to stay up to date",
   "with important crypto transactions, live analytics and breaking news.",
   "Transactions",

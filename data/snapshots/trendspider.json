@@ -1,8 +1,8 @@
 {
  "id": "trendspider",
  "url": "https://trendspider.com/pricing/",
- "fetched_at": "2026-12-30T09:40:08Z",
- "sha256": "26098e46ce3696e316543b2e41a8ffb976a8f698c4f36e2ef34463cdaa3a45bb",
+ "fetched_at": "2027-01-01T09:58:58Z",
+ "sha256": "204624818616de4d6e5fe2e29b257803835862d40dec97fabfb8d6c41617c281",
  "lines": [
   "Deploy Alerts & Bots",
   "Automate market monitoring, entries, exits, and execution with cloud-based alerts and no-code bots.",
@@ -16,7 +16,10 @@
   "Receive daily trading ideas delivered to your inbox for free.",
   "The quick, easy and free calculators to help you ‘do the math’.",
   "Browse the Learning Center, a free encyclopedia about markets.",
-  "paid yearly",
+  "14 days for $19",
+  "Or skip the trial and",
+  "/mo paid yearly",
+  "when paid yearly",
   "Alerts (365 days)",
   "Increased capacity plan for professional technical traders, scalpers, and other highly active market participants.",
   "Alerts (180 days)",

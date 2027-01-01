@@ -1,56 +1,71 @@
 {
- "checked_at": "2026-12-31T09:41:19Z",
+ "checked_at": "2027-01-01T09:58:58Z",
  "checked": 67,
- "unchanged": 48,
- "baselined": [],
+ "unchanged": 45,
+ "baselined": [
+  "zapper"
+ ],
  "changed": [
+  {
+   "id": "trendspider",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/pricing/",
+   "previous_fetch": "2026-12-30T09:40:08Z",
+   "fetched_at": "2027-01-01T09:58:58Z",
+   "added": [
+    "14 days for $19",
+    "Or skip the trial and",
+    "/mo paid yearly",
+    "when paid yearly"
+   ],
+   "removed": [
+    "paid yearly"
+   ]
+  },
   {
    "id": "coingecko",
    "name": "CoinGecko (API)",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-30T09:40:08Z",
-   "fetched_at": "2026-12-31T09:41:19Z",
+   "previous_fetch": "2026-12-31T09:41:19Z",
+   "fetched_at": "2027-01-01T09:58:58Z",
    "added": [
-    "$1.92T",
-    "$72.816B"
+    "$1.877T",
+    "$56.085B"
    ],
    "removed": [
-    "$1.826T",
-    "$54.376B",
-    "Go Ad-free"
+    "$1.92T",
+    "$72.816B"
    ]
-  },
-  {
-   "id": "coinmarketcap",
-   "name": "CoinMarketCap (API)",
-   "url": "https://coinmarketcap.com/api/pricing/",
-   "previous_fetch": "2026-12-18T08:35:13Z",
-   "fetched_at": "2026-12-31T09:41:19Z",
-   "added": [
-    "and above (Startup, Growth, Professional and Enterprise) and uses your plan's monthly API credits."
-   ],
-   "removed": []
   },
   {
    "id": "whalealert",
    "name": "Whale Alert",
    "url": "https://whale-alert.io/pricing",
-   "previous_fetch": "2026-12-30T09:40:08Z",
-   "fetched_at": "2026-12-31T09:41:19Z",
-   "added": [
-    "Coinbase confirms Christmas Day hack cost it $87.5 million, blames it on Solana bug"
-   ],
+   "previous_fetch": "2026-12-31T09:41:19Z",
+   "fetched_at": "2027-01-01T09:58:58Z",
+   "added": [],
    "removed": [
-    "Zcash price jumps 14% as Grayscale ETF attracts $25.9m in two days"
+    "Coinbase confirms Christmas Day hack cost it $87.5 million, blames it on Solana bug"
    ]
   },
   {
    "id": "dextools",
    "name": "DEXTools",
    "url": "https://www.dextools.io/app/en/pricing",
-   "previous_fetch": "2026-12-30T09:40:08Z",
-   "fetched_at": "2026-12-31T09:41:19Z",
+   "previous_fetch": "2026-12-31T09:41:19Z",
+   "fetched_at": "2027-01-01T09:58:58Z",
    "added": [
+    "$356.41M",
+    "$0.0781",
+    "$827.60K",
+    "$53.14M",
+    "$1.0007",
+    "$9.17M",
+    "$7.88M",
+    "$153.35",
+    "$310.61K"
+   ],
+   "removed": [
     "$359.05M",
     "$0.0787",
     "$1.25M",
@@ -60,33 +75,21 @@
     "$53.15M",
     "$1.0010",
     "$13.26M"
-   ],
-   "removed": [
-    "$1.61M",
-    "$0.0016",
-    "$1.75M",
-    "$41.14M",
-    "$0.0411",
-    "$259.12K",
-    "$53.14M",
-    "$1.0008",
-    "$16.90M"
    ]
   },
   {
    "id": "geckoterminal",
    "name": "GeckoTerminal",
    "url": "https://www.coingecko.com/en/api/pricing",
-   "previous_fetch": "2026-12-30T09:40:08Z",
-   "fetched_at": "2026-12-31T09:41:19Z",
+   "previous_fetch": "2026-12-31T09:41:19Z",
+   "fetched_at": "2027-01-01T09:58:58Z",
    "added": [
-    "$1.92T",
-    "$72.816B"
+    "$1.877T",
+    "$56.085B"
    ],
    "removed": [
-    "$1.826T",
-    "$54.376B",
-    "Go Ad-free"
+    "$1.92T",
+    "$72.816B"
    ]
   }
  ],
@@ -107,6 +110,11 @@
    "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://tradesanta.com/en/pricing"
   },
   {
+   "id": "cointracker",
+   "url": "https://www.cointracker.io/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://www.cointracker.io/pricing"
+  },
+  {
    "id": "koinx",
    "url": "https://www.koinx.com/pricing",
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://www.koinx.com/pricing"
@@ -124,7 +132,12 @@
   {
    "id": "nansen",
    "url": "https://www.nansen.ai/plans",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmp2f76i605', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpebaz17qm', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+  },
+  {
+   "id": "glassnode",
+   "url": "https://studio.glassnode.com/pricing",
+   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://studio.glassnode.com/pricing"
   },
   {
    "id": "messari",
@@ -132,19 +145,19 @@
    "error": "fetch_http: HTTPError: 429 Client Error: Too Many Requests for url: https://app.blockworks.com/pricing"
   },
   {
+   "id": "bubblemaps",
+   "url": "https://pro.bubblemaps.io/api/plans",
+   "error": "fetch_http: only 0 pricing lines"
+  },
+  {
    "id": "oneinch",
    "url": "https://business.1inch.com/portal/pricing",
-   "error": "fetch_chrome: TimeoutExpired: Command '['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--user-data-dir=/tmp/tmpeydyst7z', '--virtual-time-budget=15000', '--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36', '--lang=en-"
+   "error": "fetch_chrome: OSError: [Errno 39] Directory not empty: '/tmp/tmpyut4b9z4/Default'"
   },
   {
    "id": "rango",
    "url": "https://docs.rango.exchange/",
    "error": "fetch_http: only 0 pricing lines"
-  },
-  {
-   "id": "zapper",
-   "url": "https://zapper.xyz/",
-   "error": "fetch_http: HTTPError: 403 Client Error: Forbidden for url: https://opensea.io/?utm_source=zapper&utm_medium=redirect&utm_campaign=zapper_home"
   },
   {
    "id": "rugcheck",
